@@ -1,4 +1,4 @@
-# 美股模拟交易日报 - 2026-11-27
+# 美股模拟交易日报 - 2026-11-30
 
 > 策略：`us_quality_momentum` 2.1。仅用于研究验证，不构成投资建议，不连接券商或真实下单。
 > 实时验证状态：**证据不足或未通过**。
@@ -10,9 +10,9 @@
 
 | 股票池 | 组合净值 | 累计收益 | 当日收益 | 最大回撤 | 完成周期 | 当前状态 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| `large_cap_22` | 106,822.73 | +6.82% | +0.52% | 0.00% | 6 | open |
-| `diversified_60` | 100,104.88 | +0.10% | +0.55% | -0.95% | 6 | open |
-| `us_full_market` | 101,373.48 | +1.37% | +0.33% | 0.00% | 0 | open |
+| `large_cap_22` | 105,747.78 | +5.75% | -1.01% | -1.01% | 6 | open |
+| `diversified_60` | 99,388.28 | -0.61% | -0.72% | -1.66% | 6 | open |
+| `us_full_market` | 100,706.89 | +0.71% | -0.66% | -0.66% | 0 | open |
 
 ## 网格风控与成交
 
@@ -39,15 +39,15 @@
 | WMT | 127.26 | 119.62 | 134.90 | 50% | open |
 | COST | 1102.04 | 1035.92 | 1135.10 | 100% | open |
 | AAPL | 352.87 | 331.70 | 363.46 | 100% | open |
-| DIS | 121.03 | 113.77 | 128.29 | 50% | open |
+| DIS | 121.03 | 113.77 | 已完成 | 0% | closed |
 | PG | 171.00 | 160.74 | 176.13 | 100% | open |
 
 最近成交：
+- `2026-11-30` DIS 网格止盈，触发 128.29，成交 128.29，数量 81.2225。
 - `2026-11-25` DIS 网格止盈，触发 124.66，成交 124.66，数量 81.2225。
 - `2026-11-24` WMT 网格止盈，触发 131.08，成交 131.08，数量 77.2462。
 - `2026-11-19` WMT 到期退出，触发 126.04，成交 126.04，数量 77.5281。
 - `2026-11-19` MA 到期退出，触发 626.50，成交 626.50，数量 14.9684。
-- `2026-11-19` V 到期退出，触发 402.25，成交 402.25，数量 23.2370。
 
 ### us_full_market
 
@@ -69,44 +69,38 @@
 
 ### large_cap_22
 
-资讯日期 `2026-11-27`，可用标的 4/4。
+资讯日期 `2026-11-30`，可用标的 4/4。
 当前持仓周期仅展示资讯证据，不据此改仓；调整从下一周期选股开始。
 
 #### WMT
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 5 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 13 条，财报/披露 2 条，研报/评级 4 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/e-l-f-beauty-vs-235853335.html)（Motley Fool，2026-11-27T23:58:53+00:00）
+- 资料：[Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html)（Investor's Business Daily，2026-11-30T21:52:38+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Meta’s (META) Muse Could Unlock a New Revenue Stream](https://finance.yahoo.com/technology/ai/articles/meta-meta-muse-could-unlock-232353308.html)（TipRanks，2026-11-27T23:23:53+00:00）
+- 资料：[Walmart Wins On Black Friday, Leans In On Grocery](https://finance.yahoo.com/media-advertising/articles/walmart-wins-black-friday-leans-213248300.html)（MediaPost，2026-11-30T21:32:48+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Amazon, Target and Walmart Chase Holiday Toy Spending](https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html)（GuruFocus.com，2026-11-27T19:53:08+00:00）
+- 资料：[Is the “Real Bubble” in Walmart and Costco? They Trade at More Than 3x Alphabet’s Multiple](https://finance.yahoo.com/markets/stocks/articles/real-bubble-walmart-costco-trade-200449369.html)（TIKR，2026-11-30T20:04:49+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Is Walmart Stock Outperforming the Dow?](https://finance.yahoo.com/markets/stocks/articles/walmart-stock-outperforming-dow-174244035.html)（Barchart，2026-11-27T17:42:44+00:00）
+- 资料：[Walmart Stock Looks Like a Good Choice for Some Investors Amid Multiple, Strong, Positive Catalysts](https://finance.yahoo.com/markets/stocks/articles/walmart-stock-looks-good-choice-200247800.html)（Barchart，2026-11-30T20:02:47+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Stock Market Midday, Nov. 27: Tech Stocks Recover and Amazon Posts Black Friday Gains](https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-nov-27-173117564.html)（Motley Fool，2026-11-27T17:31:17+00:00）
+- 资料：[What Are Home Depot Stock Bulls Missing?](https://finance.yahoo.com/markets/stocks/articles/home-depot-stock-bulls-missing-191311834.html)（Trefis，2026-11-30T19:13:11+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### COST
 
-- 汇总：近期待核验资料 6 条，财报/披露 1 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 4 条，财报/披露 1 条，研报/评级 2 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Costco (COST) Rises Yet Lags Behind Market: Some Facts Worth Knowing](https://finance.yahoo.com/markets/stocks/articles/costco-cost-rises-yet-lags-214503212.html)（Zacks，2026-11-27T21:45:03+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Wall Street Gravitates To Reliable Retailer Costco In Rocky Market. But This Test Looms.](https://finance.yahoo.com/m/7a4a70d2-82a7-313f-b7bb-a323a8e6795c/wall-street-gravitates-to.html)（Investor's Business Daily，2026-11-27T18:14:58+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[6 Overlooked Home Features That Can Cost Buyers Big Later](https://finance.yahoo.com/real-estate/articles/6-overlooked-home-features-cost-170040415.html)（MoneyLion，2026-11-27T17:00:40+00:00）
+- 资料：[‘Health Care Is the Affordability Crisis’: Cost Soars to $54,676 per Family](https://finance.yahoo.com/healthcare/articles/health-care-affordability-crisis-cost-225552300.html)（The Fiscal Times，2026-11-30T22:55:52+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 - 资料：Bernstein main Outperform to Outperform（Yahoo Finance analyst actions，2026-11-11）
@@ -116,92 +110,93 @@
 - 资料：[8-K: Corporate Changes & Voting Matters](https://finance.yahoo.com/sec-filing/COST/0000909832-26-000134_909832)（SEC EDGAR，2026-11-10）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-05）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### AAPL
 
-- 汇总：近期待核验资料 18 条，财报/披露 2 条，研报/评级 12 条，资讯调整 +0.6 分。
-- 分析：规则化分析：正面标签为analyst_upgrade；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 汇总：近期待核验资料 14 条，财报/披露 2 条，研报/评级 12 条，资讯调整 +0.6 分。
+- 分析：规则化分析：正面标签为analyst_upgrade；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, earnings, filing。
 - 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
 - 影响面：估值与资金偏好；期限：medium_term
-- 资料：[S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus](https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-best-212946185.html)（Stocktwits，2026-11-27T21:29:46+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[AI Chip Stocks Swung Wildly—While Warren Buffett’s Apple Climbed 26%](https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-swung-wildly-204129003.html)（Investing.com，2026-11-27T20:41:29+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[OpenAI Reportedly Fires Back At Apple Over Trade Secrets And Hardware Suppliers](https://finance.yahoo.com/technology/ai/articles/openai-reportedly-fires-back-apple-201353708.html)（Stocktwits，2026-11-27T20:13:53+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Amazon, Target and Walmart Chase Holiday Toy Spending](https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html)（GuruFocus.com，2026-11-27T19:53:08+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 - 资料：China Renaissance analyst upgrade Hold to Buy（Yahoo Finance analyst actions，2026-11-11）
   - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
   - 条目分析：规则化识别到正面标签：analyst_upgrade；仅作为事件证据，不代表价格必然上涨。
   - 条目预期影响：短期可能改善盈利预期、估值或资金偏好，实际影响取决于市场定价。
+- 资料：Bernstein main Buy to Buy（Yahoo Finance analyst actions，2026-11-04）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[10-K: Periodic Financial Reports](https://finance.yahoo.com/sec-filing/AAPL/0000320193-26-000026_320193)（SEC EDGAR，2026-11-03）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-03）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：UBS main Neutral to Neutral（Yahoo Finance analyst actions，2026-11-03）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### PG
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 汇总：近期待核验资料 10 条，财报/披露 3 条，研报/评级 0 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Why Procter & Gamble (PG) Is Getting Attention Today](https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-getting-221555441.html)（Simply Wall St.，2026-11-27T22:15:55+00:00）
+- 资料：[A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million](https://finance.yahoo.com/markets/stocks/articles/3-000-monthly-dividend-paycheck-224708864.html)（24/7 Wall St.，2026-11-30T22:47:08+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[How to Build $4,875 a Month in Dividend Income and Owe $0 in Federal Tax](https://finance.yahoo.com/markets/stocks/articles/build-4-875-month-dividend-154124725.html)（24/7 Wall St.，2026-11-27T15:41:24+00:00）
+- 资料：[How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income](https://finance.yahoo.com/markets/stocks/articles/66-old-widow-turn-700-212137332.html)（24/7 Wall St.，2026-11-30T21:21:37+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[S&P 500 Investors Make Surprising Shift as Tech Stocks Sink](https://finance.yahoo.com/markets/stocks/articles/p-500-investors-surprising-shift-142353935.html)（GuruFocus.com，2026-11-27T14:23:53+00:00）
+- 资料：[Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research](https://finance.yahoo.com/healthcare/articles/dietary-supplements-market-reach-327-200200735.html)（PR Newswire，2026-11-30T20:02:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[McDonald’s Joined the Dividend Kings in September, but These 4 Have Been Kings for Decades](https://finance.yahoo.com/markets/stocks/articles/mcdonald-joined-dividend-kings-september-140358572.html)（24/7 Wall St.，2026-11-27T14:03:58+00:00）
+- 资料：[Plains All American or Procter & Gamble: The One Dividend Stock I’d Hold for the Next 20 Years](https://finance.yahoo.com/markets/stocks/articles/plains-american-procter-gamble-one-195017462.html)（TIKR，2026-11-30T19:50:17+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Forget Yield Chasing. These 5 Dividend Stocks Have Raised Payouts Through Every Recession Since the 1970s](https://finance.yahoo.com/markets/stocks/articles/forget-yield-chasing-5-dividend-140338476.html)（24/7 Wall St.，2026-11-27T14:03:38+00:00）
+- 资料：[Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends](https://finance.yahoo.com/markets/options/articles/sitting-1-2-million-ira-163818922.html)（24/7 Wall St.，2026-11-30T16:38:18+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 ### diversified_60
 
-资讯日期 `2026-11-27`，可用标的 5/5。
+资讯日期 `2026-11-30`，可用标的 5/5。
 当前持仓周期仅展示资讯证据，不据此改仓；调整从下一周期选股开始。
 
 #### WMT
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 5 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 13 条，财报/披露 2 条，研报/评级 4 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/e-l-f-beauty-vs-235853335.html)（Motley Fool，2026-11-27T23:58:53+00:00）
+- 资料：[Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html)（Investor's Business Daily，2026-11-30T21:52:38+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Meta’s (META) Muse Could Unlock a New Revenue Stream](https://finance.yahoo.com/technology/ai/articles/meta-meta-muse-could-unlock-232353308.html)（TipRanks，2026-11-27T23:23:53+00:00）
+- 资料：[Walmart Wins On Black Friday, Leans In On Grocery](https://finance.yahoo.com/media-advertising/articles/walmart-wins-black-friday-leans-213248300.html)（MediaPost，2026-11-30T21:32:48+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Amazon, Target and Walmart Chase Holiday Toy Spending](https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html)（GuruFocus.com，2026-11-27T19:53:08+00:00）
+- 资料：[Is the “Real Bubble” in Walmart and Costco? They Trade at More Than 3x Alphabet’s Multiple](https://finance.yahoo.com/markets/stocks/articles/real-bubble-walmart-costco-trade-200449369.html)（TIKR，2026-11-30T20:04:49+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Is Walmart Stock Outperforming the Dow?](https://finance.yahoo.com/markets/stocks/articles/walmart-stock-outperforming-dow-174244035.html)（Barchart，2026-11-27T17:42:44+00:00）
+- 资料：[Walmart Stock Looks Like a Good Choice for Some Investors Amid Multiple, Strong, Positive Catalysts](https://finance.yahoo.com/markets/stocks/articles/walmart-stock-looks-good-choice-200247800.html)（Barchart，2026-11-30T20:02:47+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Stock Market Midday, Nov. 27: Tech Stocks Recover and Amazon Posts Black Friday Gains](https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-nov-27-173117564.html)（Motley Fool，2026-11-27T17:31:17+00:00）
+- 资料：[What Are Home Depot Stock Bulls Missing?](https://finance.yahoo.com/markets/stocks/articles/home-depot-stock-bulls-missing-191311834.html)（Trefis，2026-11-30T19:13:11+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### COST
 
-- 汇总：近期待核验资料 6 条，财报/披露 1 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 4 条，财报/披露 1 条，研报/评级 2 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Costco (COST) Rises Yet Lags Behind Market: Some Facts Worth Knowing](https://finance.yahoo.com/markets/stocks/articles/costco-cost-rises-yet-lags-214503212.html)（Zacks，2026-11-27T21:45:03+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Wall Street Gravitates To Reliable Retailer Costco In Rocky Market. But This Test Looms.](https://finance.yahoo.com/m/7a4a70d2-82a7-313f-b7bb-a323a8e6795c/wall-street-gravitates-to.html)（Investor's Business Daily，2026-11-27T18:14:58+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[6 Overlooked Home Features That Can Cost Buyers Big Later](https://finance.yahoo.com/real-estate/articles/6-overlooked-home-features-cost-170040415.html)（MoneyLion，2026-11-27T17:00:40+00:00）
+- 资料：[‘Health Care Is the Affordability Crisis’: Cost Soars to $54,676 per Family](https://finance.yahoo.com/healthcare/articles/health-care-affordability-crisis-cost-225552300.html)（The Fiscal Times，2026-11-30T22:55:52+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 - 资料：Bernstein main Outperform to Outperform（Yahoo Finance analyst actions，2026-11-11）
@@ -209,94 +204,95 @@
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 - 资料：[8-K: Corporate Changes & Voting Matters](https://finance.yahoo.com/sec-filing/COST/0000909832-26-000134_909832)（SEC EDGAR，2026-11-10）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-05）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### AAPL
 
-- 汇总：近期待核验资料 18 条，财报/披露 2 条，研报/评级 12 条，资讯调整 +0.6 分。
-- 分析：规则化分析：正面标签为analyst_upgrade；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 汇总：近期待核验资料 14 条，财报/披露 2 条，研报/评级 12 条，资讯调整 +0.6 分。
+- 分析：规则化分析：正面标签为analyst_upgrade；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, earnings, filing。
 - 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
 - 影响面：估值与资金偏好；期限：medium_term
-- 资料：[S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus](https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-best-212946185.html)（Stocktwits，2026-11-27T21:29:46+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[AI Chip Stocks Swung Wildly—While Warren Buffett’s Apple Climbed 26%](https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-swung-wildly-204129003.html)（Investing.com，2026-11-27T20:41:29+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[OpenAI Reportedly Fires Back At Apple Over Trade Secrets And Hardware Suppliers](https://finance.yahoo.com/technology/ai/articles/openai-reportedly-fires-back-apple-201353708.html)（Stocktwits，2026-11-27T20:13:53+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Amazon, Target and Walmart Chase Holiday Toy Spending](https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html)（GuruFocus.com，2026-11-27T19:53:08+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 - 资料：China Renaissance analyst upgrade Hold to Buy（Yahoo Finance analyst actions，2026-11-11）
   - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
   - 条目分析：规则化识别到正面标签：analyst_upgrade；仅作为事件证据，不代表价格必然上涨。
   - 条目预期影响：短期可能改善盈利预期、估值或资金偏好，实际影响取决于市场定价。
+- 资料：Bernstein main Buy to Buy（Yahoo Finance analyst actions，2026-11-04）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[10-K: Periodic Financial Reports](https://finance.yahoo.com/sec-filing/AAPL/0000320193-26-000026_320193)（SEC EDGAR，2026-11-03）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-03）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：UBS main Neutral to Neutral（Yahoo Finance analyst actions，2026-11-03）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### DIS
 
-- 汇总：近期待核验资料 9 条，财报/披露 3 条，研报/评级 0 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
-- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
-- 影响面：待核验；期限：medium_term
-- 资料：[Should One Cash Number Scare Walt Disney Holders?](https://finance.yahoo.com/markets/stocks/articles/one-cash-number-scare-walt-171818293.html)（Trefis，2026-11-27T17:18:18+00:00）
+- 汇总：近期待核验资料 7 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +1.5 分。
+- 分析：规则化分析：正面标签为shareholder_return；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
+- 影响面：股东回报；期限：medium_term
+- 资料：[Disney Flops at Holiday Box Office. Movie Studios Are Still Eyeing a Record Year.](https://finance.yahoo.com/m/3f141ada-e3d3-33ec-9b49-f9354816f2ea/disney-flops-at-holiday-box.html)（Barrons.com，2026-11-30T23:23:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[He was a Hallmark Greeting Card Typesetter. Now He’s Running the Brand.](https://finance.yahoo.com/m/9285ee1d-f192-35db-a674-f0a915db88fb/he-was-a-hallmark-greeting.html)（The Wall Street Journal，2026-11-27T13:00:00+00:00）
+- 资料：[Walt Disney Stock: Is DIS Outperforming the Communication Services Sector?](https://finance.yahoo.com/markets/stocks/articles/walt-disney-stock-dis-outperforming-165658734.html)（Barchart，2026-11-30T16:56:58+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Disney Is Up 10% in 2026 and Just Hit a 52-Week High: Take Profits, or Buy More?](https://finance.yahoo.com/markets/stocks/articles/disney-10-2026-just-hit-124434937.html)（TIKR，2026-11-27T12:44:34+00:00）
+- 资料：[VSNT vs. DIS: Which Stock Is the Better Value Option?](https://finance.yahoo.com/markets/stocks/articles/vsnt-vs-dis-stock-better-154003627.html)（Zacks，2026-11-30T15:40:03+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Take-Two’s (TTWO) GTA 6 Could Be a Cash Cow for the Next Decade](https://finance.yahoo.com/markets/stocks/articles/two-ttwo-gta-6-could-213300568.html)（TipRanks，2026-11-26T21:33:00+00:00）
+- 资料：[2 Dates for Disney Investors to Circle in December](https://finance.yahoo.com/media-advertising/articles/2-dates-disney-investors-circle-134202657.html)（Motley Fool，2026-11-30T13:42:02+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Disney Stock Just Closed at Its Highest Level Since April 2022](https://finance.yahoo.com/markets/stocks/articles/disney-stock-just-closed-highest-212224669.html)（24/7 Wall St.，2026-11-26T21:22:24+00:00）
+- 资料：[How Much Upside Is Left In Disney Stock?](https://finance.yahoo.com/markets/stocks/articles/much-upside-left-disney-stock-131222171.html)（Trefis，2026-11-30T13:12:22+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### PG
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 汇总：近期待核验资料 10 条，财报/披露 3 条，研报/评级 0 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Why Procter & Gamble (PG) Is Getting Attention Today](https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-getting-221555441.html)（Simply Wall St.，2026-11-27T22:15:55+00:00）
+- 资料：[A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million](https://finance.yahoo.com/markets/stocks/articles/3-000-monthly-dividend-paycheck-224708864.html)（24/7 Wall St.，2026-11-30T22:47:08+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[How to Build $4,875 a Month in Dividend Income and Owe $0 in Federal Tax](https://finance.yahoo.com/markets/stocks/articles/build-4-875-month-dividend-154124725.html)（24/7 Wall St.，2026-11-27T15:41:24+00:00）
+- 资料：[How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income](https://finance.yahoo.com/markets/stocks/articles/66-old-widow-turn-700-212137332.html)（24/7 Wall St.，2026-11-30T21:21:37+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[S&P 500 Investors Make Surprising Shift as Tech Stocks Sink](https://finance.yahoo.com/markets/stocks/articles/p-500-investors-surprising-shift-142353935.html)（GuruFocus.com，2026-11-27T14:23:53+00:00）
+- 资料：[Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research](https://finance.yahoo.com/healthcare/articles/dietary-supplements-market-reach-327-200200735.html)（PR Newswire，2026-11-30T20:02:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[McDonald’s Joined the Dividend Kings in September, but These 4 Have Been Kings for Decades](https://finance.yahoo.com/markets/stocks/articles/mcdonald-joined-dividend-kings-september-140358572.html)（24/7 Wall St.，2026-11-27T14:03:58+00:00）
+- 资料：[Plains All American or Procter & Gamble: The One Dividend Stock I’d Hold for the Next 20 Years](https://finance.yahoo.com/markets/stocks/articles/plains-american-procter-gamble-one-195017462.html)（TIKR，2026-11-30T19:50:17+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Forget Yield Chasing. These 5 Dividend Stocks Have Raised Payouts Through Every Recession Since the 1970s](https://finance.yahoo.com/markets/stocks/articles/forget-yield-chasing-5-dividend-140338476.html)（24/7 Wall St.，2026-11-27T14:03:38+00:00）
+- 资料：[Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends](https://finance.yahoo.com/markets/options/articles/sitting-1-2-million-ira-163818922.html)（24/7 Wall St.，2026-11-30T16:38:18+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 ### us_full_market
 
-资讯日期 `2026-11-27`，可用标的 5/5。
+资讯日期 `2026-11-30`，可用标的 5/5。
 当前持仓周期仅展示资讯证据，不据此改仓；调整从下一周期选股开始。
 
 #### COST
 
-- 汇总：近期待核验资料 6 条，财报/披露 1 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 4 条，财报/披露 1 条，研报/评级 2 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Costco (COST) Rises Yet Lags Behind Market: Some Facts Worth Knowing](https://finance.yahoo.com/markets/stocks/articles/costco-cost-rises-yet-lags-214503212.html)（Zacks，2026-11-27T21:45:03+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Wall Street Gravitates To Reliable Retailer Costco In Rocky Market. But This Test Looms.](https://finance.yahoo.com/m/7a4a70d2-82a7-313f-b7bb-a323a8e6795c/wall-street-gravitates-to.html)（Investor's Business Daily，2026-11-27T18:14:58+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[6 Overlooked Home Features That Can Cost Buyers Big Later](https://finance.yahoo.com/real-estate/articles/6-overlooked-home-features-cost-170040415.html)（MoneyLion，2026-11-27T17:00:40+00:00）
+- 资料：[‘Health Care Is the Affordability Crisis’: Cost Soars to $54,676 per Family](https://finance.yahoo.com/healthcare/articles/health-care-affordability-crisis-cost-225552300.html)（The Fiscal Times，2026-11-30T22:55:52+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 - 资料：Bernstein main Outperform to Outperform（Yahoo Finance analyst actions，2026-11-11）
@@ -306,32 +302,36 @@
 - 资料：[8-K: Corporate Changes & Voting Matters](https://finance.yahoo.com/sec-filing/COST/0000909832-26-000134_909832)（SEC EDGAR，2026-11-10）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-05）
+  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### WMT
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 5 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 13 条，财报/披露 2 条，研报/评级 4 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/e-l-f-beauty-vs-235853335.html)（Motley Fool，2026-11-27T23:58:53+00:00）
+- 资料：[Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)](https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html)（Investor's Business Daily，2026-11-30T21:52:38+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Meta’s (META) Muse Could Unlock a New Revenue Stream](https://finance.yahoo.com/technology/ai/articles/meta-meta-muse-could-unlock-232353308.html)（TipRanks，2026-11-27T23:23:53+00:00）
+- 资料：[Walmart Wins On Black Friday, Leans In On Grocery](https://finance.yahoo.com/media-advertising/articles/walmart-wins-black-friday-leans-213248300.html)（MediaPost，2026-11-30T21:32:48+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Amazon, Target and Walmart Chase Holiday Toy Spending](https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html)（GuruFocus.com，2026-11-27T19:53:08+00:00）
+- 资料：[Is the “Real Bubble” in Walmart and Costco? They Trade at More Than 3x Alphabet’s Multiple](https://finance.yahoo.com/markets/stocks/articles/real-bubble-walmart-costco-trade-200449369.html)（TIKR，2026-11-30T20:04:49+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Is Walmart Stock Outperforming the Dow?](https://finance.yahoo.com/markets/stocks/articles/walmart-stock-outperforming-dow-174244035.html)（Barchart，2026-11-27T17:42:44+00:00）
+- 资料：[Walmart Stock Looks Like a Good Choice for Some Investors Amid Multiple, Strong, Positive Catalysts](https://finance.yahoo.com/markets/stocks/articles/walmart-stock-looks-good-choice-200247800.html)（Barchart，2026-11-30T20:02:47+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Stock Market Midday, Nov. 27: Tech Stocks Recover and Amazon Posts Black Friday Gains](https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-nov-27-173117564.html)（Motley Fool，2026-11-27T17:31:17+00:00）
+- 资料：[What Are Home Depot Stock Bulls Missing?](https://finance.yahoo.com/markets/stocks/articles/home-depot-stock-bulls-missing-191311834.html)（Trefis，2026-11-30T19:13:11+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### PTC
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 1 条，资讯调整 -1.2 分。
+- 汇总：近期待核验资料 9 条，财报/披露 2 条，研报/评级 1 条，资讯调整 -1.2 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为analyst_downgrade；资料覆盖 analyst_research, company_news, earnings, filing。
 - 预期影响：资讯层偏负面，下一新周期降低排序分；若出现多类严重风险则排除候选。
 - 影响面：估值与资金偏好；期限：medium_term
@@ -353,45 +353,45 @@
 
 #### PG
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 汇总：近期待核验资料 10 条，财报/披露 3 条，研报/评级 0 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Why Procter & Gamble (PG) Is Getting Attention Today](https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-getting-221555441.html)（Simply Wall St.，2026-11-27T22:15:55+00:00）
+- 资料：[A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million](https://finance.yahoo.com/markets/stocks/articles/3-000-monthly-dividend-paycheck-224708864.html)（24/7 Wall St.，2026-11-30T22:47:08+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[How to Build $4,875 a Month in Dividend Income and Owe $0 in Federal Tax](https://finance.yahoo.com/markets/stocks/articles/build-4-875-month-dividend-154124725.html)（24/7 Wall St.，2026-11-27T15:41:24+00:00）
+- 资料：[How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income](https://finance.yahoo.com/markets/stocks/articles/66-old-widow-turn-700-212137332.html)（24/7 Wall St.，2026-11-30T21:21:37+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[S&P 500 Investors Make Surprising Shift as Tech Stocks Sink](https://finance.yahoo.com/markets/stocks/articles/p-500-investors-surprising-shift-142353935.html)（GuruFocus.com，2026-11-27T14:23:53+00:00）
+- 资料：[Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research](https://finance.yahoo.com/healthcare/articles/dietary-supplements-market-reach-327-200200735.html)（PR Newswire，2026-11-30T20:02:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[McDonald’s Joined the Dividend Kings in September, but These 4 Have Been Kings for Decades](https://finance.yahoo.com/markets/stocks/articles/mcdonald-joined-dividend-kings-september-140358572.html)（24/7 Wall St.，2026-11-27T14:03:58+00:00）
+- 资料：[Plains All American or Procter & Gamble: The One Dividend Stock I’d Hold for the Next 20 Years](https://finance.yahoo.com/markets/stocks/articles/plains-american-procter-gamble-one-195017462.html)（TIKR，2026-11-30T19:50:17+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Forget Yield Chasing. These 5 Dividend Stocks Have Raised Payouts Through Every Recession Since the 1970s](https://finance.yahoo.com/markets/stocks/articles/forget-yield-chasing-5-dividend-140338476.html)（24/7 Wall St.，2026-11-27T14:03:38+00:00）
+- 资料：[Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends](https://finance.yahoo.com/markets/options/articles/sitting-1-2-million-ira-163818922.html)（24/7 Wall St.，2026-11-30T16:38:18+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### CAH
 
-- 汇总：近期待核验资料 14 条，财报/披露 1 条，研报/评级 7 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
+- 汇总：近期待核验资料 14 条，财报/披露 3 条，研报/评级 5 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Is Cardinal Health (CAH) Cheap Following Fresh Humidifier Market Focus?](https://finance.yahoo.com/healthcare/articles/cardinal-health-cah-cheap-following-201005482.html)（Simply Wall St.，2026-11-27T20:10:05+00:00）
+- 资料：[What Makes Cardinal Health (CAH) a Strong Momentum Stock: Buy Now?](https://finance.yahoo.com/markets/stocks/articles/makes-cardinal-health-cah-strong-160003658.html)（Zacks，2026-11-30T16:00:03+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Did Earnings Estimate Upgrades Just Shift Cardinal Health's (CAH) Investment Narrative?](https://finance.yahoo.com/markets/stocks/articles/did-earnings-estimate-upgrades-just-191102408.html)（Simply Wall St.，2026-11-27T19:11:02+00:00）
+- 资料：[Here's Why Investors Should Hold IQV Stock in Their Portfolios Now](https://finance.yahoo.com/healthcare/articles/heres-why-investors-hold-iqv-132100440.html)（Zacks，2026-11-30T13:21:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Here's Why You Should Retain WAT Stock in Your Portfolio for Now](https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-wat-stock-165700210.html)（Zacks，2026-11-27T16:57:00+00:00）
+- 资料：[Reasons to Add Cardinal Health Stock to Your Portfolio Now](https://finance.yahoo.com/healthcare/articles/reasons-add-cardinal-health-stock-123100623.html)（Zacks，2026-11-30T12:31:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Hospital Bedsheet and Pillow Covers - Global Strategic Business Report 2026: Capitalize on $9.4 Billion by 2032 as Cardinal Health, Ecolab, Medline Industries and Stryker Vie for Share](https://finance.yahoo.com/healthcare/articles/hospital-bedsheet-pillow-covers-global-144800370.html)（GlobeNewswire，2026-11-27T14:48:00+00:00）
+- 资料：[Here's Why You Should Retain DaVita Stock in Your Portfolio for Now](https://finance.yahoo.com/healthcare/articles/heres-why-retain-davita-stock-122500207.html)（Zacks，2026-11-30T12:25:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Should Value Investors Buy Cardinal Health (CAH) Stock?](https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-cardinal-health-134003493.html)（Zacks，2026-11-27T13:40:03+00:00）
+- 资料：[Cigna Stock Trades at a Discount: Should Investors Hold or Buy?](https://finance.yahoo.com/markets/stocks/articles/cigna-stock-trades-discount-investors-122200951.html)（Zacks，2026-11-30T12:22:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
@@ -569,6 +569,7 @@
 | 2026-11-20 | 买入 | WMT | 127.26 | 154.4924 | cycle_entry | US daily open simulation |
 | 2026-11-24 | 卖出 | WMT | 131.08 | 77.2462 | grid_take_profit | Yahoo Finance daily OHLC |
 | 2026-11-25 | 卖出 | DIS | 124.66 | 81.2225 | grid_take_profit | Yahoo Finance daily OHLC |
+| 2026-11-30 | 卖出 | DIS | 128.29 | 81.2225 | grid_take_profit | Yahoo Finance daily OHLC |
 
 ### us_full_market
 
@@ -588,11 +589,11 @@
 
 | 基准 | 基准累计收益 | 策略超额 |
 | --- | ---: | ---: |
-| SPY | -3.10% | +9.92pp |
-| QQQ | -4.56% | +11.38pp |
-| IWM | -7.19% | +14.01pp |
-| DIA | -3.05% | +9.87pp |
-| RSP | -0.07% | +6.89pp |
+| SPY | -2.49% | +8.23pp |
+| QQQ | -3.51% | +9.26pp |
+| IWM | -7.25% | +13.00pp |
+| DIA | -3.08% | +8.83pp |
+| RSP | -0.38% | +6.13pp |
 
 当前周期：`open`，信号日 `2026-11-19`。
 周期策略版本：`2.1`；评分卡：`us_evidence_news_v3`。
@@ -602,11 +603,11 @@
 
 | 基准 | 基准累计收益 | 策略超额 |
 | --- | ---: | ---: |
-| SPY | -3.10% | +3.20pp |
-| QQQ | -4.56% | +4.66pp |
-| IWM | -7.19% | +7.29pp |
-| DIA | -3.05% | +3.16pp |
-| RSP | -0.07% | +0.17pp |
+| SPY | -2.49% | +1.88pp |
+| QQQ | -3.51% | +2.90pp |
+| IWM | -7.25% | +6.64pp |
+| DIA | -3.08% | +2.47pp |
+| RSP | -0.38% | -0.23pp |
 
 当前周期：`open`，信号日 `2026-11-19`。
 周期策略版本：`2.1`；评分卡：`us_evidence_news_v3`。
@@ -616,11 +617,11 @@
 
 | 基准 | 基准累计收益 | 策略超额 |
 | --- | ---: | ---: |
-| SPY | +1.86% | -0.49pp |
-| QQQ | +1.70% | -0.32pp |
-| IWM | +3.77% | -2.39pp |
-| DIA | +3.30% | -1.93pp |
-| RSP | +2.81% | -1.43pp |
+| SPY | +2.51% | -1.80pp |
+| QQQ | +2.82% | -2.11pp |
+| IWM | +3.70% | -2.99pp |
+| DIA | +3.27% | -2.56pp |
+| RSP | +2.49% | -1.78pp |
 
 当前周期：`open`，信号日 `2026-11-19`。
 周期策略版本：`2.1`；评分卡：`us_evidence_news_v3`。
