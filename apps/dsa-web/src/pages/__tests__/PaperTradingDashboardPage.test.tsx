@@ -254,4 +254,21 @@ describe('PaperTradingDashboardPage', () => {
       { cache: 'no-store' },
     );
   });
+
+  it('toggles dark/light theme and benchmark series legend visibility', async () => {
+    const { container } = render(<PaperTradingDashboardPage />);
+    expect(await screen.findByRole('heading', { name: '模拟组合收益与候选追踪' })).toBeInTheDocument();
+
+    const root = container.querySelector('.paper-dashboard');
+    expect(root).toHaveAttribute('data-paper-theme', 'dark');
+
+    fireEvent.click(screen.getByRole('button', { name: '切换浅色主题' }));
+    expect(root).toHaveAttribute('data-paper-theme', 'light');
+    expect(screen.getByRole('button', { name: '切换深色主题' })).toBeInTheDocument();
+
+    const spyLegend = screen.getByRole('button', { name: 'SPY' });
+    expect(spyLegend).toHaveAttribute('data-hidden', 'false');
+    fireEvent.click(spyLegend);
+    expect(spyLegend).toHaveAttribute('data-hidden', 'true');
+  });
 });
