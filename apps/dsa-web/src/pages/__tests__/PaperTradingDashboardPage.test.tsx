@@ -271,4 +271,79 @@ describe('PaperTradingDashboardPage', () => {
     fireEvent.click(spyLegend);
     expect(spyLegend).toHaveAttribute('data-hidden', 'true');
   });
+
+  it('provides fallback source links for URL-less analyst items and expands beyond 3 items', async () => {
+    const richNewsState = {
+      ...state,
+      portfolios: {
+        large_cap_22: {
+          ...state.portfolios.large_cap_22,
+          latest_news_intelligence: {
+            as_of: '2026-12-03',
+            requested: 1,
+            available: 1,
+            status: 'available',
+            affects_current_cycle: false,
+            items: {
+              AAPL: {
+                code: 'AAPL',
+                as_of: '2026-12-03',
+                status: 'available',
+                summary: '近期待核验资料 4 条，资讯调整 +0.6 分。',
+                score_adjustment: 0.6,
+                risk_flags: [],
+                hard_exclusion: false,
+                items: [
+                  {
+                    category: 'analyst_research',
+                    title: 'China Renaissance analyst upgrade Hold to Buy',
+                    url: '',
+                    source: 'Yahoo Finance analyst actions',
+                    published_at: '2026-11-11',
+                  },
+                  {
+                    category: 'analyst_research',
+                    title: 'Bernstein main Buy to Buy',
+                    url: '',
+                    source: 'Yahoo Finance analyst actions',
+                    published_at: '2026-11-04',
+                  },
+                  {
+                    category: 'earnings',
+                    title: '10-K: Periodic Financial Reports',
+                    url: 'https://finance.yahoo.com/sec-filing/AAPL/0000320193',
+                    source: 'SEC EDGAR',
+                    published_at: '2026-11-03',
+                  },
+                  {
+                    category: 'company_news',
+                    title: 'Apple December Update Story',
+                    url: 'https://example.com/aapl-dec',
+                    source: 'Example News',
+                    published_at: '2026-12-03T22:00:00+00:00',
+                  },
+                ],
+              },
+            },
+          },
+        },
+      },
+    };
+    vi.mocked(fetch).mockResolvedValue({
+      ok: true,
+      json: async () => richNewsState,
+    } as Response);
+
+    render(<PaperTradingDashboardPage />);
+    const analystLink = await screen.findByRole('link', { name: /China Renaissance analyst upgrade Hold to Buy/ });
+    expect(analystLink).toHaveAttribute('href', 'https://finance.yahoo.com/quote/AAPL/analysis/');
+
+    expect(screen.queryByRole('link', { name: /Apple December Update Story/ })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: '展开全部 4 条' }));
+    expect(screen.getByRole('link', { name: /Apple December Update Story/ })).toHaveAttribute(
+      'href',
+      'https://example.com/aapl-dec',
+    );
+    expect(screen.getByRole('button', { name: '收起更多资讯' })).toBeInTheDocument();
+  });
 });

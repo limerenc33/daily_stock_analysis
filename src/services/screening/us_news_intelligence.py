@@ -13,10 +13,13 @@ from datetime import date, datetime, timedelta, timezone
 import math
 import re
 from typing import Mapping, Sequence
+from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 
 INTELLIGENCE_SCORECARD_VERSION = "us_evidence_news_v3"
 INTELLIGENCE_STRATEGY_VERSION = "2.1"
+_US_MARKET_TZ = ZoneInfo("America/New_York")
 
 _POSITIVE_TERMS = {
     "earnings_beat": ("earnings beat", "beats estimates", "beat estimates", "profit beat"),
@@ -101,7 +104,7 @@ class YahooUSNewsIntelligenceProvider:
 
             search = yf.Search(
                 "US stock market Federal Reserve earnings",
-                news_count=self.news_count,
+                news_count=max(self.news_count * 3, 24),
                 lists_count=0,
                 recommended=0,
             )
@@ -115,10 +118,14 @@ class YahooUSNewsIntelligenceProvider:
 
         errors: list[str] = []
         items: list[dict[str, object]] = []
+        # Request a wider window before date filtering so high-volume tickers
+        # (such as AAPL/NVDA) still retain stories from the target US session
+        # when the job runs during early UTC hours of the next calendar day.
+        fetch_news_count = max(self.news_count * 3, 24)
         try:
             search = yf.Search(
                 code,
-                news_count=self.news_count,
+                news_count=fetch_news_count,
                 lists_count=0,
                 recommended=0,
             )
@@ -128,10 +135,18 @@ class YahooUSNewsIntelligenceProvider:
 
         ticker = yf.Ticker(code)
         try:
+            ticker_news = getattr(ticker, "news", None)
+            if callable(ticker_news):
+                ticker_news = ticker_news()
+            items.extend(_normalize_yahoo_news(ticker_news, as_of=as_of, code=code))
+        except Exception as exc:
+            errors.append(f"ticker_news: {exc}")
+
+        try:
             raw_filings = getattr(ticker, "sec_filings", None)
             if callable(raw_filings):
                 raw_filings = raw_filings()
-            items.extend(_normalize_sec_filings(raw_filings, as_of=as_of))
+            items.extend(_normalize_sec_filings(raw_filings, as_of=as_of, code=code))
         except Exception as exc:
             errors.append(f"filings: {exc}")
 
@@ -139,7 +154,7 @@ class YahooUSNewsIntelligenceProvider:
             upgrades = getattr(ticker, "upgrades_downgrades", None)
             if callable(upgrades):
                 upgrades = upgrades()
-            items.extend(_normalize_analyst_actions(upgrades, as_of=as_of))
+            items.extend(_normalize_analyst_actions(upgrades, as_of=as_of, code=code))
         except Exception as exc:
             errors.append(f"research: {exc}")
 
@@ -336,7 +351,7 @@ def _normalize_yahoo_news(
         if not title:
             continue
         published_at = _iso_datetime(content.get("pubDate") or content.get("providerPublishTime"))
-        if published_at and published_at.date() > as_of:
+        if published_at and published_at.astimezone(_US_MARKET_TZ).date() > as_of:
             continue
         provider = content.get("provider")
         if isinstance(provider, Mapping):
@@ -398,7 +413,12 @@ def _news_item_matches_code(
     return not explicit_symbols or normalized_code in explicit_symbols
 
 
-def _normalize_sec_filings(raw: object, *, as_of: date) -> list[dict[str, object]]:
+def _normalize_sec_filings(
+    raw: object,
+    *,
+    as_of: date,
+    code: str | None = None,
+) -> list[dict[str, object]]:
     records: list[Mapping[str, object]] = []
     if isinstance(raw, list):
         records = [item for item in raw if isinstance(item, Mapping)]
@@ -407,6 +427,7 @@ def _normalize_sec_filings(raw: object, *, as_of: date) -> list[dict[str, object
             records = list(raw.reset_index().to_dict("records"))
         except Exception:
             records = []
+    fallback_url = _yahoo_quote_section_url(code, "sec-filings")
     output = []
     for item in records[:20]:
         form = str(item.get("type") or item.get("form") or item.get("Form") or "").upper()
@@ -421,7 +442,7 @@ def _normalize_sec_filings(raw: object, *, as_of: date) -> list[dict[str, object
             "category": "earnings" if form in {"10-Q", "10-K", "20-F"} else "filing",
             "title": f"{form}: {title}"[:300],
             "summary": str(item.get("description") or "").strip()[:800],
-            "url": _first_url(item.get("edgarUrl"), item.get("url"), item.get("link")),
+            "url": _first_url(item.get("edgarUrl"), item.get("url"), item.get("link")) or fallback_url,
             "source": "SEC EDGAR",
             "published_at": filed.isoformat() if filed else None,
             **annotations,
@@ -429,13 +450,19 @@ def _normalize_sec_filings(raw: object, *, as_of: date) -> list[dict[str, object
     return output
 
 
-def _normalize_analyst_actions(raw: object, *, as_of: date) -> list[dict[str, object]]:
+def _normalize_analyst_actions(
+    raw: object,
+    *,
+    as_of: date,
+    code: str | None = None,
+) -> list[dict[str, object]]:
     if raw is None or not hasattr(raw, "reset_index"):
         return []
     try:
         records = raw.reset_index().to_dict("records")
     except Exception:
         return []
+    fallback_url = _yahoo_quote_section_url(code, "analysis")
     output = []
     for item in records[:30]:
         action_date = _date_value(item.get("GradeDate") or item.get("Date") or item.get("index"))
@@ -457,12 +484,19 @@ def _normalize_analyst_actions(raw: object, *, as_of: date) -> list[dict[str, ob
             "category": "analyst_research",
             "title": title[:300],
             "summary": "公开分析师评级变更记录；具体观点以来源页面为准。",
-            "url": "",
+            "url": _first_url(item.get("url"), item.get("link")) or fallback_url,
             "source": "Yahoo Finance analyst actions",
             "published_at": action_date.isoformat() if action_date else None,
             **annotations,
         })
     return output
+
+
+def _yahoo_quote_section_url(code: str | None, section: str) -> str:
+    normalized = str(code or "").strip().upper()
+    if not normalized:
+        return ""
+    return f"https://finance.yahoo.com/quote/{quote(normalized, safe='')}/{section}/"
 
 
 def _first_text(*values: object) -> str:

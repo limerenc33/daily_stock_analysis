@@ -830,3 +830,88 @@ def test_full_market_historical_directory_and_empty_selection(monkeypatch):
     advance_paper_trading_state(state, histories, as_of=dates[101], market_ranker=rank)
     assert market["active_cycle"]["selected"][0]["code"] == "NEW"
     assert market["snapshots"][-1]["strategy_equity"] == 100000
+
+
+def test_news_date_cutoff_uses_us_market_timezone_and_analyst_links():
+    from src.services.screening.us_news_intelligence import _normalize_yahoo_news
+
+    items = _normalize_yahoo_news([
+        {
+            "content": {
+                "title": "AAPL evening post-close story",
+                "pubDate": "2026-12-04T03:30:00Z",  # 2026-12-03 22:30 EST
+                "canonicalUrl": {"url": "https://example.com/aapl-evening"},
+            },
+            "relatedTickers": ["AAPL"],
+        },
+        {
+            "content": {
+                "title": "AAPL next NY day story",
+                "pubDate": "2026-12-04T06:00:00Z",  # 2026-12-04 01:00 EST
+                "canonicalUrl": {"url": "https://example.com/aapl-next-day"},
+            },
+            "relatedTickers": ["AAPL"],
+        },
+    ], as_of=date(2026, 12, 3), code="AAPL")
+
+    assert [item["title"] for item in items] == ["AAPL evening post-close story"]
+
+    class _Frame:
+        def reset_index(self):
+            return self
+
+        def to_dict(self, mode):
+            assert mode == "records"
+            return [{
+                "GradeDate": date(2026, 11, 11),
+                "Firm": "China Renaissance",
+                "Action": "up",
+                "FromGrade": "Hold",
+                "ToGrade": "Buy",
+            }]
+
+    analyst_items = _normalize_analyst_actions(_Frame(), as_of=date(2026, 12, 3), code="AAPL")
+    assert analyst_items[0]["url"] == "https://finance.yahoo.com/quote/AAPL/analysis/"
+
+
+def test_yahoo_news_provider_merges_ticker_news_when_search_window_is_filtered(monkeypatch):
+    import types
+
+    class _FakeSearch:
+        def __init__(self, query, news_count=8, lists_count=0, recommended=0):
+            assert query == "AAPL"
+            assert news_count >= 24
+            self.news = [{
+                "content": {
+                    "title": "AAPL next-day article",
+                    "pubDate": "2026-12-04T06:30:00Z",
+                    "canonicalUrl": {"url": "https://example.com/next-day"},
+                },
+                "relatedTickers": ["AAPL"],
+            }]
+
+    class _FakeTicker:
+        def __init__(self, code):
+            assert code == "AAPL"
+            self.news = [{
+                "content": {
+                    "title": "AAPL December session update",
+                    "pubDate": "2026-12-04T01:15:00Z",  # 2026-12-03 20:15 EST
+                    "canonicalUrl": {"url": "https://example.com/aapl-dec-3"},
+                },
+                "relatedTickers": ["AAPL"],
+            }]
+            self.sec_filings = []
+            self.upgrades_downgrades = None
+
+    monkeypatch.setitem(
+        __import__("sys").modules,
+        "yfinance",
+        types.SimpleNamespace(Search=_FakeSearch, Ticker=_FakeTicker),
+    )
+
+    provider = YahooUSNewsIntelligenceProvider(news_count=8, max_workers=1)
+    result = provider.collect(["AAPL"], as_of=date(2026, 12, 3))["AAPL"]
+    assert result["status"] == "available"
+    assert result["items"][0]["title"] == "AAPL December session update"
+    assert result["items"][0]["url"] == "https://example.com/aapl-dec-3"

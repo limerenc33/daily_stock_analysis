@@ -379,6 +379,28 @@ const exitReasonLabel = (reason?: string) => ({
   time_exit: '到期退出',
 }[reason || ''] || reason || '退出');
 
+const resolveNewsItemLink = (
+  code: string,
+  item: IntelligenceItem,
+): { href: string; isFallback: boolean } | null => {
+  const rawUrl = item.url?.trim() || '';
+  if (/^https?:\/\//i.test(rawUrl)) {
+    return { href: rawUrl, isFallback: false };
+  }
+  const normalizedCode = code.trim().toUpperCase();
+  if (!normalizedCode) {
+    return null;
+  }
+  const encoded = encodeURIComponent(normalizedCode);
+  if (item.category === 'analyst_research') {
+    return { href: `https://finance.yahoo.com/quote/${encoded}/analysis/`, isFallback: true };
+  }
+  if (item.category === 'filing' || item.category === 'earnings') {
+    return { href: `https://finance.yahoo.com/quote/${encoded}/sec-filings/`, isFallback: true };
+  }
+  return { href: `https://finance.yahoo.com/quote/${encoded}/news/`, isFallback: true };
+};
+
 const MetricCard = ({
   label,
   value,
@@ -510,6 +532,19 @@ const PaperTradingDashboardPage = () => {
   const [activePortfolio, setActivePortfolio] = useState('large_cap_22');
   const [theme, setTheme] = useState<PaperTheme>(readStoredTheme);
   const [hiddenSeries, setHiddenSeries] = useState<Set<string>>(() => new Set());
+  const [expandedNewsCodes, setExpandedNewsCodes] = useState<Set<string>>(() => new Set());
+
+  const toggleNewsExpanded = useCallback((code: string) => {
+    setExpandedNewsCodes((prev) => {
+      const next = new Set(prev);
+      if (next.has(code)) {
+        next.delete(code);
+      } else {
+        next.add(code);
+      }
+      return next;
+    });
+  }, []);
 
   const toggleTheme = useCallback(() => {
     setTheme((prev) => {
@@ -1481,38 +1516,64 @@ const PaperTradingDashboardPage = () => {
                 </div>
 
                 <div className="min-w-0 divide-y divide-[var(--pt-border-subtle)]">
-                  {(intel.items || []).slice(0, 3).map((item, index) => (
-                    <div key={`${code}-${item.title}-${index}`} className="py-2.5 first:pt-0 last:pb-0">
-                      {item.url ? (
-                        <a
-                          href={item.url}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="pt-news-link inline-flex max-w-full items-center gap-1.5 text-sm font-medium"
-                        >
-                          <span className="truncate">{item.title}</span>
-                          <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-65" />
-                        </a>
-                      ) : (
-                        <p className="text-sm font-medium pt-text-primary">{item.title}</p>
-                      )}
-                      <p className="mt-1 text-xs pt-text-muted">
-                        {item.source} · {item.category} · {item.published_at || '日期未知'} · {item.sentiment || '待核验'}
-                      </p>
-                      {item.summary ? (
-                        <p className="mt-1.5 text-xs leading-5 pt-text-secondary">原文摘要：{item.summary}</p>
-                      ) : null}
-                      {item.analysis ? (
-                        <p className="mt-1 text-xs leading-5 pt-text-secondary">条目分析：{item.analysis}</p>
-                      ) : null}
-                      {item.expected_impact ? (
-                        <p className="mt-1 text-xs leading-5 pt-text-secondary">预期影响：{item.expected_impact}</p>
-                      ) : null}
-                    </div>
-                  ))}
-                  {!intel.items?.length ? (
-                    <p className="py-2 text-sm pt-text-muted">没有可核验的近期资料，不做资讯加减分</p>
-                  ) : null}
+                  {(() => {
+                    const allItems = intel.items || [];
+                    const isExpanded = expandedNewsCodes.has(code);
+                    const visibleItems = isExpanded ? allItems : allItems.slice(0, 3);
+                    return (
+                      <>
+                        {visibleItems.map((item, index) => {
+                          const link = resolveNewsItemLink(code, item);
+                          return (
+                            <div key={`${code}-${item.title}-${index}`} className="py-2.5 first:pt-0 last:pb-0">
+                              {link ? (
+                                <a
+                                  href={link.href}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="pt-news-link inline-flex max-w-full items-center gap-1.5 text-sm font-medium"
+                                >
+                                  <span className="truncate">{item.title}</span>
+                                  {link.isFallback ? (
+                                    <span className="pt-pill shrink-0 !px-1.5 !py-0 text-[10px]">来源页</span>
+                                  ) : null}
+                                  <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-65" />
+                                </a>
+                              ) : (
+                                <p className="text-sm font-medium pt-text-primary">{item.title}</p>
+                              )}
+                              <p className="mt-1 text-xs pt-text-muted">
+                                {item.source} · {item.category} · {item.published_at || '日期未知'} · {item.sentiment || '待核验'}
+                              </p>
+                              {item.summary ? (
+                                <p className="mt-1.5 text-xs leading-5 pt-text-secondary">原文摘要：{item.summary}</p>
+                              ) : null}
+                              {item.analysis ? (
+                                <p className="mt-1 text-xs leading-5 pt-text-secondary">条目分析：{item.analysis}</p>
+                              ) : null}
+                              {item.expected_impact ? (
+                                <p className="mt-1 text-xs leading-5 pt-text-secondary">预期影响：{item.expected_impact}</p>
+                              ) : null}
+                            </div>
+                          );
+                        })}
+                        {allItems.length > 3 ? (
+                          <div className="pt-2.5">
+                            <button
+                              type="button"
+                              onClick={() => toggleNewsExpanded(code)}
+                              className="pt-pill cursor-pointer transition-colors hover:border-[var(--pt-border-strong)] hover:text-[var(--pt-text)]"
+                            >
+                              {isExpanded ? '收起更多资讯' : `展开全部 ${allItems.length} 条`}
+                            </button>
+                          </div>
+                        ) : null}
+                        {!allItems.length ? (
+                          <p className="py-2 text-sm pt-text-muted">没有可核验的近期资料，不做资讯加减分</p>
+                        ) : null}
+                      </>
+                    );
+                  })()}
                 </div>
               </article>
             ))}
