@@ -1,4 +1,4 @@
-# 美股模拟交易日报 - 2026-12-03
+# 美股模拟交易日报 - 2026-12-11
 
 > 策略：`us_quality_momentum` 2.1。仅用于研究验证，不构成投资建议，不连接券商或真实下单。
 > 实时验证状态：**证据不足或未通过**。
@@ -10,58 +10,44 @@
 
 | 股票池 | 组合净值 | 累计收益 | 当日收益 | 最大回撤 | 完成周期 | 当前状态 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| `large_cap_22` | 105,510.00 | +5.51% | +0.43% | -1.23% | 6 | open |
-| `diversified_60` | 99,210.90 | -0.79% | +0.34% | -1.84% | 6 | open |
-| `us_full_market` | 100,485.04 | +0.49% | +0.73% | -0.88% | 0 | open |
+| `large_cap_22` | 105,912.54 | +5.91% | +0.38% | -0.85% | 7 | pending |
+| `diversified_60` | 99,511.17 | -0.49% | +0.30% | -1.54% | 7 | pending |
+| `us_full_market` | 100,903.56 | +0.90% | +0.42% | -0.46% | 1 | pending |
 
 ## 网格风控与成交
 
 ### large_cap_22
 
-| 代码 | 入场价 | 止损价 | 下一止盈格 | 剩余仓位 | 状态 |
-| --- | ---: | ---: | ---: | ---: | --- |
-| WMT | 127.26 | 119.62 | 134.90 | 50% | open |
-| COST | 1102.04 | 1035.92 | 1135.10 | 100% | open |
-| AAPL | 352.87 | 331.70 | 363.46 | 100% | open |
-| PG | 171.00 | 160.74 | 176.13 | 100% | open |
+当前尚未开仓，网格价将在下一交易日开盘成交后生成。
 
 最近成交：
-- `2026-11-24` WMT 网格止盈，触发 131.08，成交 131.08，数量 103.5524。
-- `2026-11-19` WMT 到期退出，触发 126.04，成交 126.04，数量 83.1442。
-- `2026-11-19` MA 到期退出，触发 626.50，成交 626.50，数量 16.0528。
-- `2026-11-19` V 到期退出，触发 402.25，成交 402.25，数量 24.9203。
-- `2026-11-16` PG 网格止盈，触发 172.10，成交 172.16，数量 63.5001。
+- `2026-12-04` PG 到期退出，触发 175.88，成交 175.88，数量 77.0648。
+- `2026-12-04` PG 网格止盈，触发 176.13，成交 176.94，数量 77.0648。
+- `2026-12-04` AAPL 到期退出，触发 345.87，成交 345.87，数量 74.6908。
+- `2026-12-04` COST 到期退出，触发 1105.04，成交 1105.04，数量 23.9158。
+- `2026-12-04` WMT 到期退出，触发 126.51，成交 126.51，数量 103.5524。
 
 ### diversified_60
 
-| 代码 | 入场价 | 止损价 | 下一止盈格 | 剩余仓位 | 状态 |
-| --- | ---: | ---: | ---: | ---: | --- |
-| WMT | 127.26 | 119.62 | 134.90 | 50% | open |
-| COST | 1102.04 | 1035.92 | 1135.10 | 100% | open |
-| AAPL | 352.87 | 331.70 | 363.46 | 100% | open |
-| DIS | 121.03 | 113.77 | 已完成 | 0% | closed |
-| PG | 171.00 | 160.74 | 176.13 | 100% | open |
+当前尚未开仓，网格价将在下一交易日开盘成交后生成。
 
 最近成交：
-- `2026-11-30` DIS 网格止盈，触发 128.29，成交 128.29，数量 81.2225。
-- `2026-11-25` DIS 网格止盈，触发 124.66，成交 124.66，数量 81.2225。
-- `2026-11-24` WMT 网格止盈，触发 131.08，成交 131.08，数量 77.2462。
-- `2026-11-19` WMT 到期退出，触发 126.04，成交 126.04，数量 77.5281。
-- `2026-11-19` MA 到期退出，触发 626.50，成交 626.50，数量 14.9684。
+- `2026-12-04` PG 到期退出，触发 175.88，成交 175.88，数量 57.4875。
+- `2026-12-04` PG 网格止盈，触发 176.13，成交 176.94，数量 57.4875。
+- `2026-12-04` AAPL 到期退出，触发 345.87，成交 345.87，数量 55.7166。
+- `2026-12-04` COST 到期退出，触发 1105.04，成交 1105.04，数量 17.8403。
+- `2026-12-04` WMT 到期退出，触发 126.51，成交 126.51，数量 77.2462。
 
 ### us_full_market
 
-| 代码 | 入场价 | 止损价 | 下一止盈格 | 剩余仓位 | 状态 |
-| --- | ---: | ---: | ---: | ---: | --- |
-| COST | 1102.04 | 1035.92 | 1135.10 | 100% | open |
-| WMT | 127.26 | 119.62 | 134.90 | 50% | open |
-| PTC | 195.43 | 183.70 | 201.29 | 100% | open |
-| PG | 171.00 | 160.74 | 176.13 | 100% | open |
-| CAH | 276.52 | 259.93 | 293.11 | 50% | open |
+当前尚未开仓，网格价将在下一交易日开盘成交后生成。
 
 最近成交：
-- `2026-11-25` CAH 网格止盈，触发 284.82，成交 284.82，数量 36.1638。
-- `2026-11-24` WMT 网格止盈，触发 131.08，成交 131.08，数量 78.5793。
+- `2026-12-04` CAH 到期退出，触发 270.11，成交 270.11，数量 36.1638。
+- `2026-12-04` PG 到期退出，触发 175.88，成交 175.88，数量 58.4795。
+- `2026-12-04` PG 网格止盈，触发 176.13，成交 176.94，数量 58.4795。
+- `2026-12-04` PTC 到期退出，触发 196.50，成交 196.50，数量 102.3384。
+- `2026-12-04` WMT 到期退出，触发 126.51，成交 126.51，数量 78.5793。
 
 ## 每日重点资讯、财报与研报
 
@@ -69,335 +55,300 @@
 
 ### large_cap_22
 
-资讯日期 `2026-12-03`，可用标的 4/4。
-当前持仓周期仅展示资讯证据，不据此改仓；调整从下一周期选股开始。
+资讯日期 `2026-12-11`，可用标的 3/3。
 
-#### WMT
+#### V
 
-- 汇总：近期待核验资料 12 条，财报/披露 1 条，研报/评级 4 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
-- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
-- 影响面：待核验；期限：medium_term
-- 资料：[Walmart Insider Sold Shares Worth $416,459, According to a Recent SEC Filing](https://finance.yahoo.com/markets/stocks/articles/walmart-insider-sold-shares-worth-220246245.html)（MT Newswires，2026-12-03T22:02:46+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[The Walt Disney Company Board Appoints Doug McMillon as New Director](https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html)（Business Wire，2026-12-03T21:15:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Taco Bell parent Yum Brands hires a chief AI officer](https://finance.yahoo.com/technology/ai/articles/taco-bell-parent-yum-brands-172554930.html)（Nation's Restaurant News，2026-12-03T17:25:54+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands](https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html)（Simply Wall St.，2026-12-03T17:12:49+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Costco's November Sales Surge as Its Value Strategy Pays Off](https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html)（Zacks，2026-12-03T17:12:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-
-#### COST
-
-- 汇总：近期待核验资料 7 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 21 条，财报/披露 4 条，研报/评级 2 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Mark Cuban’s Cost Plus Drugs Can Slash Your Prescriptions by Hundreds — But Every Dollar You Spend Counts as $0 Toward Your Medicare Part D Deductible](https://finance.yahoo.com/healthcare/articles/mark-cuban-cost-plus-drugs-223823193.html)（24/7 Wall St.，2026-12-03T22:38:23+00:00）
+- 资料：[Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets](https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-sees-modest-020943987.html)（Simply Wall St.，2026-12-12T02:09:43+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%](https://finance.yahoo.com/markets/stocks/articles/nvidia-other-ai-stocks-bleed-221844374.html)（Barchart，2026-12-03T22:18:44+00:00）
+- 资料：[US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages](https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html)（Stocktwits，2026-12-11T23:09:55+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Former economic czar Babacan puts cost of Turkey's fund scandal at $245bn](https://finance.yahoo.com/economy/articles/former-economic-czar-babacan-puts-215121096.html)（IntelliNews，2026-12-03T21:51:21+00:00）
+- 资料：[Bank of America Raises Its Visa Target to $500. Is It Still Too Low?](https://finance.yahoo.com/markets/stocks/articles/bank-america-raises-visa-target-204534575.html)（TIKR，2026-12-11T20:45:34+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Costco sales growth accelerates as Bank of America raises earnings forecasts](https://finance.yahoo.com/markets/stocks/articles/costco-sales-growth-accelerates-bank-195900192.html)（Proactive，2026-12-03T19:59:00+00:00）
+- 资料：[Visa, Top Picks For 2027 With Upside To 56% — And What We Think](https://finance.yahoo.com/m/bec677ed-5c76-3573-8630-223591839ad2/visa%2C-top-picks-for-2027-with.html)（Investor's Business Daily，2026-12-11T20:24:26+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：Bernstein main Outperform to Outperform（Yahoo Finance analyst actions，2026-11-11）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+- 资料：[Visa Just Posted Record Revenue. Here’s What $1,000 Invested 10 Years Ago Is Worth Today](https://finance.yahoo.com/markets/stocks/articles/visa-just-posted-record-revenue-184742201.html)（24/7 Wall St.，2026-12-11T18:47:42+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
-#### AAPL
+#### MA
 
-- 汇总：近期待核验资料 14 条，财报/披露 2 条，研报/评级 12 条，资讯调整 +0.6 分。
-- 分析：规则化分析：正面标签为analyst_upgrade；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, earnings, filing。
-- 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
-- 影响面：估值与资金偏好；期限：medium_term
-- 资料：China Renaissance analyst upgrade Hold to Buy（Yahoo Finance analyst actions，2026-11-11）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：规则化识别到正面标签：analyst_upgrade；仅作为事件证据，不代表价格必然上涨。
-  - 条目预期影响：短期可能改善盈利预期、估值或资金偏好，实际影响取决于市场定价。
-- 资料：Bernstein main Buy to Buy（Yahoo Finance analyst actions，2026-11-04）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+- 汇总：近期待核验资料 18 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
+- 影响面：待核验；期限：medium_term
+- 资料：[Anvil enters Mastercard's crypto program alongside Circle and PayPal](https://finance.yahoo.com/markets/crypto/articles/anvil-enters-mastercards-crypto-program-001000175.html)（TheStreet，2026-12-12T00:10:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[10-K: Periodic Financial Reports](https://finance.yahoo.com/sec-filing/AAPL/0000320193-26-000026_320193)（SEC EDGAR，2026-11-03）
+- 资料：[Mastercard Is Up 23% in a Year. Bank of America Sees Another 21%](https://finance.yahoo.com/markets/stocks/articles/mastercard-23-bank-america-sees-232314773.html)（TIKR，2026-12-11T23:23:14+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-03）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+- 资料：[US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages](https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html)（Stocktwits，2026-12-11T23:09:55+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：UBS main Neutral to Neutral（Yahoo Finance analyst actions，2026-11-03）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
+- 资料：[Bank of America Raises Its Visa Target to $500. Is It Still Too Low?](https://finance.yahoo.com/markets/stocks/articles/bank-america-raises-visa-target-204534575.html)（TIKR，2026-12-11T20:45:34+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here](https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html)（Investor's Business Daily，2026-12-11T16:32:46+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### PG
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 0 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
+- 汇总：近期待核验资料 18 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Terry Smith Is Cutting Big Tech. Why Is He Still Betting on Procter and Gamble (PG)?](https://finance.yahoo.com/markets/stocks/articles/terry-smith-cutting-big-tech-231202084.html)（Insider Monkey，2026-12-03T23:12:02+00:00）
+- 资料：[$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85](https://finance.yahoo.com/markets/stocks/articles/500-000-schd-pays-1-230140903.html)（24/7 Wall St.，2026-12-11T23:01:40+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It](https://finance.yahoo.com/markets/stocks/articles/4-000-monthly-dividend-paycheck-192021376.html)（24/7 Wall St.，2026-12-03T19:20:21+00:00）
+- 资料：[Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.](https://finance.yahoo.com/markets/stocks/articles/coca-cola-costco-colgate-palmolive-175002696.html)（Motley Fool，2026-12-11T17:50:02+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Here's What $1,000 a Month From SCHD Costs Now](https://finance.yahoo.com/markets/stocks/articles/heres-1-000-month-schd-181649191.html)（Motley Fool，2026-12-03T18:16:49+00:00）
+- 资料：[Vitamin Supplements Market to Hit USD 111.6 Billion by 2034 as GLP-1 Users Fill Nutrient Gaps: Maximize Market Research](https://finance.yahoo.com/healthcare/articles/vitamin-supplements-market-hit-usd-154500774.html)（PR Newswire，2026-12-11T15:45:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever](https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-gift-yourself-185002263.html)（Motley Fool，2026-12-02T18:50:02+00:00）
+- 资料：[SCHD vs. DGRO: Which of America’s Favorite Dividend ETFs Is the Better Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/schd-vs-dgro-america-favorite-140332927.html)（24/7 Wall St.，2026-12-11T14:03:32+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-sees-share-gains-171330149.html)（MarketBeat，2026-12-02T17:13:30+00:00）
+- 资料：[Truvant Names Kristi Castro Chief Executive Officer; Stewart Atkinson to Continue as Non-Executive Chairman](https://finance.yahoo.com/small-business/articles/truvant-names-kristi-castro-chief-130600945.html)（PR Newswire，2026-12-11T13:06:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 ### diversified_60
 
-资讯日期 `2026-12-03`，可用标的 5/5。
-当前持仓周期仅展示资讯证据，不据此改仓；调整从下一周期选股开始。
-
-#### WMT
-
-- 汇总：近期待核验资料 12 条，财报/披露 1 条，研报/评级 4 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
-- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
-- 影响面：待核验；期限：medium_term
-- 资料：[Walmart Insider Sold Shares Worth $416,459, According to a Recent SEC Filing](https://finance.yahoo.com/markets/stocks/articles/walmart-insider-sold-shares-worth-220246245.html)（MT Newswires，2026-12-03T22:02:46+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[The Walt Disney Company Board Appoints Doug McMillon as New Director](https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html)（Business Wire，2026-12-03T21:15:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Taco Bell parent Yum Brands hires a chief AI officer](https://finance.yahoo.com/technology/ai/articles/taco-bell-parent-yum-brands-172554930.html)（Nation's Restaurant News，2026-12-03T17:25:54+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands](https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html)（Simply Wall St.，2026-12-03T17:12:49+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Costco's November Sales Surge as Its Value Strategy Pays Off](https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html)（Zacks，2026-12-03T17:12:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-
-#### COST
-
-- 汇总：近期待核验资料 7 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
-- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
-- 影响面：待核验；期限：medium_term
-- 资料：[Mark Cuban’s Cost Plus Drugs Can Slash Your Prescriptions by Hundreds — But Every Dollar You Spend Counts as $0 Toward Your Medicare Part D Deductible](https://finance.yahoo.com/healthcare/articles/mark-cuban-cost-plus-drugs-223823193.html)（24/7 Wall St.，2026-12-03T22:38:23+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%](https://finance.yahoo.com/markets/stocks/articles/nvidia-other-ai-stocks-bleed-221844374.html)（Barchart，2026-12-03T22:18:44+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Former economic czar Babacan puts cost of Turkey's fund scandal at $245bn](https://finance.yahoo.com/economy/articles/former-economic-czar-babacan-puts-215121096.html)（IntelliNews，2026-12-03T21:51:21+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Costco sales growth accelerates as Bank of America raises earnings forecasts](https://finance.yahoo.com/markets/stocks/articles/costco-sales-growth-accelerates-bank-195900192.html)（Proactive，2026-12-03T19:59:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：Bernstein main Outperform to Outperform（Yahoo Finance analyst actions，2026-11-11）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-
-#### AAPL
-
-- 汇总：近期待核验资料 14 条，财报/披露 2 条，研报/评级 12 条，资讯调整 +0.6 分。
-- 分析：规则化分析：正面标签为analyst_upgrade；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, earnings, filing。
-- 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
-- 影响面：估值与资金偏好；期限：medium_term
-- 资料：China Renaissance analyst upgrade Hold to Buy（Yahoo Finance analyst actions，2026-11-11）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：规则化识别到正面标签：analyst_upgrade；仅作为事件证据，不代表价格必然上涨。
-  - 条目预期影响：短期可能改善盈利预期、估值或资金偏好，实际影响取决于市场定价。
-- 资料：Bernstein main Buy to Buy（Yahoo Finance analyst actions，2026-11-04）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[10-K: Periodic Financial Reports](https://finance.yahoo.com/sec-filing/AAPL/0000320193-26-000026_320193)（SEC EDGAR，2026-11-03）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：JP Morgan main Overweight to Overweight（Yahoo Finance analyst actions，2026-11-03）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：UBS main Neutral to Neutral（Yahoo Finance analyst actions，2026-11-03）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+资讯日期 `2026-12-11`，可用标的 10/10。
 
 #### DIS
 
-- 汇总：近期待核验资料 8 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, filing。
+- 汇总：近期待核验资料 24 条，财报/披露 1 条，研报/评级 3 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Disney (DIS) Stock Looks Fully Priced On Its 48% Run](https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-looks-fully-221436337.html)（Simply Wall St.，2026-12-03T22:14:36+00:00）
+- 资料：[Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem](https://finance.yahoo.com/m/ac8887aa-c068-3ba7-a3c0-9625149f9d82/netflix%E2%80%99s-world-cup-deal-is.html)（Barrons.com，2026-12-11T20:33:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[The Walt Disney Company Board Appoints Doug McMillon as New Director](https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html)（Business Wire，2026-12-03T21:15:00+00:00）
+- 资料：[Market Chatter: Walt Disney Executives Looking to Cut Costs on Jimmy Kimmel's Show](https://finance.yahoo.com/media-advertising/articles/market-chatter-walt-disney-executives-175407079.html)（MT Newswires，2026-12-11T17:54:07+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Disney Stock Just Hit a Four-Year High. Is It Time to Buy?](https://finance.yahoo.com/markets/stocks/articles/disney-stock-just-hit-four-185909389.html)（Motley Fool，2026-12-03T18:59:09+00:00）
+- 资料：[Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs](https://finance.yahoo.com/m/39889c56-c8a1-3bbe-b855-1f5431886656/disney-seeks-to-renew-jimmy.html)（The Wall Street Journal，2026-12-11T17:18:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Prediction: Disney Will Beat the Nasdaq, S&P 500, and Dow for the First Time Since 2018](https://finance.yahoo.com/markets/stocks/articles/prediction-disney-beat-nasdaq-p-165002553.html)（Motley Fool，2026-12-03T16:50:02+00:00）
+- 资料：[Disney Eyes Lucrative Growth Opportunity Beyond Streaming](https://finance.yahoo.com/media-advertising/articles/disney-eyes-lucrative-growth-opportunity-170342899.html)（GuruFocus.com，2026-12-11T17:03:42+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Disney and Blue Star Families Make the Holidays Magic for Military Families in San Diego](https://finance.yahoo.com/media-advertising/articles/disney-blue-star-families-holidays-165000199.html)（Business Wire，2026-12-03T16:50:00+00:00）
+- 资料：[Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships](https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-names-jennifer-141846077.html)（Simply Wall St.，2026-12-11T14:18:46+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+
+#### MA
+
+- 汇总：近期待核验资料 18 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
+- 影响面：待核验；期限：medium_term
+- 资料：[Anvil enters Mastercard's crypto program alongside Circle and PayPal](https://finance.yahoo.com/markets/crypto/articles/anvil-enters-mastercards-crypto-program-001000175.html)（TheStreet，2026-12-12T00:10:00+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Mastercard Is Up 23% in a Year. Bank of America Sees Another 21%](https://finance.yahoo.com/markets/stocks/articles/mastercard-23-bank-america-sees-232314773.html)（TIKR，2026-12-11T23:23:14+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages](https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html)（Stocktwits，2026-12-11T23:09:55+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Bank of America Raises Its Visa Target to $500. Is It Still Too Low?](https://finance.yahoo.com/markets/stocks/articles/bank-america-raises-visa-target-204534575.html)（TIKR，2026-12-11T20:45:34+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here](https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html)（Investor's Business Daily，2026-12-11T16:32:46+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 #### PG
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 0 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
+- 汇总：近期待核验资料 18 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Terry Smith Is Cutting Big Tech. Why Is He Still Betting on Procter and Gamble (PG)?](https://finance.yahoo.com/markets/stocks/articles/terry-smith-cutting-big-tech-231202084.html)（Insider Monkey，2026-12-03T23:12:02+00:00）
+- 资料：[$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85](https://finance.yahoo.com/markets/stocks/articles/500-000-schd-pays-1-230140903.html)（24/7 Wall St.，2026-12-11T23:01:40+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It](https://finance.yahoo.com/markets/stocks/articles/4-000-monthly-dividend-paycheck-192021376.html)（24/7 Wall St.，2026-12-03T19:20:21+00:00）
+- 资料：[Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.](https://finance.yahoo.com/markets/stocks/articles/coca-cola-costco-colgate-palmolive-175002696.html)（Motley Fool，2026-12-11T17:50:02+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Here's What $1,000 a Month From SCHD Costs Now](https://finance.yahoo.com/markets/stocks/articles/heres-1-000-month-schd-181649191.html)（Motley Fool，2026-12-03T18:16:49+00:00）
+- 资料：[Vitamin Supplements Market to Hit USD 111.6 Billion by 2034 as GLP-1 Users Fill Nutrient Gaps: Maximize Market Research](https://finance.yahoo.com/healthcare/articles/vitamin-supplements-market-hit-usd-154500774.html)（PR Newswire，2026-12-11T15:45:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever](https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-gift-yourself-185002263.html)（Motley Fool，2026-12-02T18:50:02+00:00）
+- 资料：[SCHD vs. DGRO: Which of America’s Favorite Dividend ETFs Is the Better Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/schd-vs-dgro-america-favorite-140332927.html)（24/7 Wall St.，2026-12-11T14:03:32+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-sees-share-gains-171330149.html)（MarketBeat，2026-12-02T17:13:30+00:00）
+- 资料：[Truvant Names Kristi Castro Chief Executive Officer; Stewart Atkinson to Continue as Non-Executive Chairman](https://finance.yahoo.com/small-business/articles/truvant-names-kristi-castro-chief-130600945.html)（PR Newswire，2026-12-11T13:06:00+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+
+#### V
+
+- 汇总：近期待核验资料 21 条，财报/披露 4 条，研报/评级 2 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
+- 影响面：待核验；期限：medium_term
+- 资料：[Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets](https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-sees-modest-020943987.html)（Simply Wall St.，2026-12-12T02:09:43+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages](https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html)（Stocktwits，2026-12-11T23:09:55+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Bank of America Raises Its Visa Target to $500. Is It Still Too Low?](https://finance.yahoo.com/markets/stocks/articles/bank-america-raises-visa-target-204534575.html)（TIKR，2026-12-11T20:45:34+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Visa, Top Picks For 2027 With Upside To 56% — And What We Think](https://finance.yahoo.com/m/bec677ed-5c76-3573-8630-223591839ad2/visa%2C-top-picks-for-2027-with.html)（Investor's Business Daily，2026-12-11T20:24:26+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Visa Just Posted Record Revenue. Here’s What $1,000 Invested 10 Years Ago Is Worth Today](https://finance.yahoo.com/markets/stocks/articles/visa-just-posted-record-revenue-184742201.html)（24/7 Wall St.，2026-12-11T18:47:42+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+
+#### MCD
+
+- 汇总：近期待核验资料 20 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
+- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
+- 影响面：待核验；期限：medium_term
+- 资料：[McDonald’s sues operator over failed rent payments](https://finance.yahoo.com/small-business/articles/mcdonald-sues-operator-over-failed-164600394.html)（Restaurant Dive，2026-12-11T16:46:00+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[McDonald's (MCD) Stock Looks 28% Overvalued On Its Cash Flow Outlook](https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-stock-looks-28-151656256.html)（Simply Wall St.，2026-12-11T15:16:56+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says](https://finance.yahoo.com/small-business/articles/rich-parents-spend-1m-tutors-020006754.html)（Benzinga，2026-12-11T02:00:06+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[McDonald's wants your opinion on menu and store changes](https://finance.yahoo.com/small-business/articles/mcdonalds-asks-customers-menu-store-001700375.html)（TheStreet，2026-12-11T00:17:00+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Dow Drops 1,586 Points as Rate Hike, AI Questions Abound: Stock Market Today](https://finance.yahoo.com/markets/stocks/articles/dow-drops-1-586-points-211527351.html)（Kiplinger，2026-12-10T21:15:27+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
 ### us_full_market
 
-资讯日期 `2026-12-03`，可用标的 5/5。
-当前持仓周期仅展示资讯证据，不据此改仓；调整从下一周期选股开始。
+资讯日期 `2026-12-11`，可用标的 15/15。
 
-#### COST
+#### DIS
 
-- 汇总：近期待核验资料 7 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings, filing。
-- 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
-- 影响面：待核验；期限：medium_term
-- 资料：[Mark Cuban’s Cost Plus Drugs Can Slash Your Prescriptions by Hundreds — But Every Dollar You Spend Counts as $0 Toward Your Medicare Part D Deductible](https://finance.yahoo.com/healthcare/articles/mark-cuban-cost-plus-drugs-223823193.html)（24/7 Wall St.，2026-12-03T22:38:23+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%](https://finance.yahoo.com/markets/stocks/articles/nvidia-other-ai-stocks-bleed-221844374.html)（Barchart，2026-12-03T22:18:44+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Former economic czar Babacan puts cost of Turkey's fund scandal at $245bn](https://finance.yahoo.com/economy/articles/former-economic-czar-babacan-puts-215121096.html)（IntelliNews，2026-12-03T21:51:21+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Costco sales growth accelerates as Bank of America raises earnings forecasts](https://finance.yahoo.com/markets/stocks/articles/costco-sales-growth-accelerates-bank-195900192.html)（Proactive，2026-12-03T19:59:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：Bernstein main Outperform to Outperform（Yahoo Finance analyst actions，2026-11-11）
-  - 原文摘要：公开分析师评级变更记录；具体观点以来源页面为准。
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-
-#### WMT
-
-- 汇总：近期待核验资料 12 条，财报/披露 1 条，研报/评级 4 条，资讯调整 +0.0 分。
+- 汇总：近期待核验资料 24 条，财报/披露 1 条，研报/评级 3 条，资讯调整 +0.0 分。
 - 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Walmart Insider Sold Shares Worth $416,459, According to a Recent SEC Filing](https://finance.yahoo.com/markets/stocks/articles/walmart-insider-sold-shares-worth-220246245.html)（MT Newswires，2026-12-03T22:02:46+00:00）
+- 资料：[Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem](https://finance.yahoo.com/m/ac8887aa-c068-3ba7-a3c0-9625149f9d82/netflix%E2%80%99s-world-cup-deal-is.html)（Barrons.com，2026-12-11T20:33:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[The Walt Disney Company Board Appoints Doug McMillon as New Director](https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html)（Business Wire，2026-12-03T21:15:00+00:00）
+- 资料：[Market Chatter: Walt Disney Executives Looking to Cut Costs on Jimmy Kimmel's Show](https://finance.yahoo.com/media-advertising/articles/market-chatter-walt-disney-executives-175407079.html)（MT Newswires，2026-12-11T17:54:07+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Taco Bell parent Yum Brands hires a chief AI officer](https://finance.yahoo.com/technology/ai/articles/taco-bell-parent-yum-brands-172554930.html)（Nation's Restaurant News，2026-12-03T17:25:54+00:00）
+- 资料：[Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs](https://finance.yahoo.com/m/39889c56-c8a1-3bbe-b855-1f5431886656/disney-seeks-to-renew-jimmy.html)（The Wall Street Journal，2026-12-11T17:18:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands](https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html)（Simply Wall St.，2026-12-03T17:12:49+00:00）
+- 资料：[Disney Eyes Lucrative Growth Opportunity Beyond Streaming](https://finance.yahoo.com/media-advertising/articles/disney-eyes-lucrative-growth-opportunity-170342899.html)（GuruFocus.com，2026-12-11T17:03:42+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Costco's November Sales Surge as Its Value Strategy Pays Off](https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html)（Zacks，2026-12-03T17:12:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-
-#### PTC
-
-- 汇总：近期待核验资料 11 条，财报/披露 3 条，研报/评级 1 条，资讯调整 -1.2 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为analyst_downgrade；资料覆盖 analyst_research, company_news, earnings, filing。
-- 预期影响：资讯层偏负面，下一新周期降低排序分；若出现多类严重风险则排除候选。
-- 影响面：估值与资金偏好；期限：medium_term
-- 资料：[PTC (PTC), What Is Behind The Fresh Attention On The Stock?](https://finance.yahoo.com/markets/stocks/articles/ptc-ptc-behind-fresh-attention-092135303.html)（Simply Wall St.，2026-12-03T09:21:35+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[SPEC Releases SPECapc for Creo 12 Benchmark for Performance Evaluation of Systems Running the Latest Versions of PTC Creo](https://finance.yahoo.com/technology/articles/spec-releases-specapc-creo-12-090000870.html)（GlobeNewswire，2026-12-03T09:00:00+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Is PTC (PTC) A Bargain After Its AI Product Push?](https://finance.yahoo.com/markets/stocks/articles/ptc-ptc-bargain-ai-product-081103860.html)（Simply Wall St.，2026-12-03T08:11:03+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[PTC (PTC) Unveiled Orion AI At PTC NEXT Barcelona](https://finance.yahoo.com/technology/ai/articles/ptc-ptc-unveiled-orion-ai-071904654.html)（Simply Wall St.，2026-12-03T07:19:04+00:00）
-  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
-  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[What Did Autodesk's Quarter Change For Its Stock?](https://finance.yahoo.com/markets/stocks/articles/did-autodesks-quarter-change-stock-163303539.html)（Trefis，2026-12-02T16:33:03+00:00）
+- 资料：[Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships](https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-names-jennifer-141846077.html)（Simply Wall St.，2026-12-11T14:18:46+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
-#### PG
+#### REGN
 
-- 汇总：近期待核验资料 10 条，财报/披露 2 条，研报/评级 0 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 company_news, earnings, filing。
+- 汇总：近期待核验资料 23 条，财报/披露 1 条，研报/评级 1 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Terry Smith Is Cutting Big Tech. Why Is He Still Betting on Procter and Gamble (PG)?](https://finance.yahoo.com/markets/stocks/articles/terry-smith-cutting-big-tech-231202084.html)（Insider Monkey，2026-12-03T23:12:02+00:00）
+- 资料：[Correction: Regeneron Pharmaceuticals' Pasatru Recommended for EU Approval to Prevent Heterotopic Ossification](https://finance.yahoo.com/healthcare/articles/correction-regeneron-pharmaceuticals-apos-pasatru-121139146.html)（MT Newswires，2026-12-11T12:11:39+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It](https://finance.yahoo.com/markets/stocks/articles/4-000-monthly-dividend-paycheck-192021376.html)（24/7 Wall St.，2026-12-03T19:20:21+00:00）
+- 资料：[Regeneron Pharmaceuticals' Pasatru Recommended for EU Approval to Prevent Heterotopic](https://finance.yahoo.com/healthcare/articles/regeneron-pharmaceuticals-apos-pasatru-recommended-113037702.html)（MT Newswires，2026-12-11T11:30:37+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Here's What $1,000 a Month From SCHD Costs Now](https://finance.yahoo.com/markets/stocks/articles/heres-1-000-month-schd-181649191.html)（Motley Fool，2026-12-03T18:16:49+00:00）
+- 资料：[Pasatru® (garetosmab) Recommended for EU Approval by the CHMP to Prevent Heterotopic Ossification (HO) in Adults with Fibrodysplasia Ossificans Progressiva (FOP)](https://finance.yahoo.com/healthcare/articles/pasatru-garetosmab-recommended-eu-approval-110000828.html)（GlobeNewswire，2026-12-11T11:00:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever](https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-gift-yourself-185002263.html)（Motley Fool，2026-12-02T18:50:02+00:00）
+- 资料：[North America Mid-Size Pharmaceutical Market Forecast to Grow from $330.90 Billion (2025) to $562.94 Billion by 2034, Profiling Regeneron, BioMarin, Jazz Pharmaceuticals, Incyte & 6 Other Key Players](https://finance.yahoo.com/healthcare/articles/north-america-mid-size-pharmaceutical-165800074.html)（GlobeNewswire，2026-12-10T16:58:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-sees-share-gains-171330149.html)（MarketBeat，2026-12-02T17:13:30+00:00）
+- 资料：[Was Regeneron Stock's Run Hiding In Plain Sight?](https://finance.yahoo.com/markets/stocks/articles/regeneron-stocks-run-hiding-plain-163935510.html)（Trefis，2026-12-10T16:39:35+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
-#### CAH
+#### CASY
 
-- 汇总：近期待核验资料 14 条，财报/披露 1 条，研报/评级 6 条，资讯调整 +0.0 分。
-- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, filing。
+- 汇总：近期待核验资料 24 条，财报/披露 12 条，研报/评级 3 条，资讯调整 +3.0 分。
+- 分析：规则化分析：正面标签为earnings_beat；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings。
+- 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
+- 影响面：盈利预期；期限：short_term
+- 资料：[Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies](https://ca.finance.yahoo.com/news/principal-financials-shares-fall-8-204408136.html)（Reuters，2026-12-11T20:44:08+00:00）
+  - 原文摘要：By Manya Saini and Arasu Kannagi Basil Dec 11 (Reuters) - A multi-day outage at Principal Financial Group has prompted several companies to temporarily declare "blackouts" restricting employees'
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Principal outage escalates, triggering 401(k) blackouts at AmEx, McCormick, others](https://finance.yahoo.com/markets/options/articles/principal-outage-escalates-triggering-401-135533572.html)（Investing.com，2026-12-11T13:55:33+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[What Did Casey's Quarter Change For Shareholders?](https://finance.yahoo.com/markets/stocks/articles/did-caseys-quarter-change-shareholders-112336724.html)（Trefis，2026-12-11T11:23:36+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Casey's Demonstrates Inside Sales Strength Amid Tougher Fuel Compares, UBS Says](https://finance.yahoo.com/markets/stocks/articles/casey-apos-demonstrates-inside-sales-195228185.html)（MT Newswires，2026-12-10T19:52:28+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Why Casey’s Growth Story Is Increasingly About Pizza, Not Gasoline](https://finance.yahoo.com/markets/stocks/articles/why-casey-growth-story-increasingly-184500249.html)（MarketBeat，2026-12-10T18:45:00+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+
+#### LYV
+
+- 汇总：近期待核验资料 23 条，财报/披露 5 条，研报/评级 3 条，资讯调整 +1.5 分。
+- 分析：规则化分析：正面标签为earnings_beat；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings。
+- 预期影响：资讯层偏正面，下一新周期最多提高排序分至 +4 分；不直接保证价格上涨。
+- 影响面：盈利预期；期限：short_term
+- 资料：[How Hard Was It To Hold Live Nation Stock?](https://finance.yahoo.com/markets/stocks/articles/hard-hold-live-nation-stock-124930233.html)（Trefis，2026-12-11T12:49:30+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Market Chatter: Live Nation Entertainment Rival Anschutz Mulls IPO](https://finance.yahoo.com/markets/stocks/articles/market-chatter-live-nation-entertainment-093635627.html)（MT Newswires，2026-12-11T09:36:35+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Live Nation Entertainment (LYV) Stock Looks Fully Priced As Its 125% Run Continues](https://finance.yahoo.com/markets/stocks/articles/live-nation-entertainment-lyv-stock-080738273.html)（Simply Wall St.，2026-12-06T08:07:38+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Has Buying Live Nation Stock At A High Paid Off?](https://finance.yahoo.com/markets/stocks/articles/buying-live-nation-stock-high-135126333.html)（Trefis，2026-12-04T13:51:26+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+- 资料：[Americans Are Still Splurging on Concerts—Lifting Live Nation to $189](https://finance.yahoo.com/markets/stocks/articles/americans-still-splurging-concerts-lifting-114508156.html)（Investing.com，2026-12-03T11:45:08+00:00）
+  - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
+  - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
+
+#### COR
+
+- 汇总：近期待核验资料 23 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
+- 分析：规则化分析：正面标签为未识别规则化正面标签；风险标签为未识别规则化负面标签；资料覆盖 analyst_research, company_news, earnings。
 - 预期影响：资讯层未形成净调整，候选仍主要由技术证据排序。
 - 影响面：待核验；期限：medium_term
-- 资料：[Top Analyst Reports for Eli Lilly, Mastercard & Marvell](https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html)（Zacks，2026-12-03T21:26:00+00:00）
+- 资料：[Is Cencora (COR) Still A Bargain After The EyeSouth Deal?](https://finance.yahoo.com/markets/stocks/articles/cencora-cor-still-bargain-eyesouth-182229599.html)（Simply Wall St.，2026-12-11T18:22:29+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Hot and Cold Therapy Market Set to Reach $1.9 Billion by 2030 as Demand for Wearable Recovery Solutions Rises | Capitalize on 8% CAGR with 3M, Cardinal Health, Hyperice, and Enovis](https://finance.yahoo.com/healthcare/articles/hot-cold-therapy-market-set-144700231.html)（GlobeNewswire，2026-12-03T14:47:00+00:00）
+- 资料：[Want $5,800 In Passive Income? Invest $100,000 In Each of These 4 Healthcare Stocks](https://finance.yahoo.com/healthcare/articles/want-5-800-passive-income-181746922.html)（24/7 Wall St.，2026-12-11T18:17:46+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[Here's Why You Should Add RadNet Stock to Your Portfolio Now](https://finance.yahoo.com/markets/stocks/articles/heres-why-add-radnet-stock-115200368.html)（Zacks，2026-12-03T11:52:00+00:00）
+- 资料：[Healthcare Third-Party Logistics (3PL) Market Forecast to Grow from $285.09 Billion (2026) to $438.60 Billion by 2032, Profiling UPS, FedEx, Kuehne + Nagel, DSV, Cencora & 22 Other Key Players](https://finance.yahoo.com/healthcare/articles/healthcare-third-party-logistics-3pl-141800548.html)（GlobeNewswire，2026-12-11T14:18:00+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[What Is Driving Cardinal Health Stock?](https://finance.yahoo.com/markets/stocks/articles/driving-cardinal-health-stock-183144648.html)（Trefis，2026-12-02T18:31:44+00:00）
+- 资料：[Morgan Stanley Adjusts Price Target on Cencora to $410 From $377](https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-price-target-133425066.html)（MT Newswires，2026-12-11T13:34:25+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
-- 资料：[AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy for 2027?](https://finance.yahoo.com/healthcare/articles/abbvie-vs-novo-nordisk-pharmaceutical-160801692.html)（Motley Fool，2026-12-02T16:08:01+00:00）
+- 资料：[Cencora (COR) Wins FTC Clearance, Is It Still 8% Below Fair Value?](https://finance.yahoo.com/healthcare/articles/cencora-cor-wins-ftc-clearance-121257347.html)（Simply Wall St.，2026-12-11T12:12:57+00:00）
   - 条目分析：标题未命中预设正负面词表，未对事实作额外推断。
   - 条目预期影响：暂不改变排序分，等待原文、后续披露和价格反应。
 
@@ -487,6 +438,11 @@
 | 2026-11-20 | 买入 | PG | 171.00 | 154.1295 | cycle_entry | US daily open simulation |
 | 2026-11-20 | 买入 | WMT | 127.26 | 207.1047 | cycle_entry | US daily open simulation |
 | 2026-11-24 | 卖出 | WMT | 131.08 | 103.5524 | grid_take_profit | Yahoo Finance daily OHLC |
+| 2026-12-04 | 卖出 | AAPL | 345.87 | 74.6908 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | COST | 1105.04 | 23.9158 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | PG | 176.94 | 77.0648 | grid_take_profit | Yahoo Finance daily open gap |
+| 2026-12-04 | 卖出 | PG | 175.88 | 77.0648 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | WMT | 126.51 | 103.5524 | time_exit | Yahoo Finance daily close |
 
 ### diversified_60
 
@@ -576,6 +532,11 @@
 | 2026-11-24 | 卖出 | WMT | 131.08 | 77.2462 | grid_take_profit | Yahoo Finance daily OHLC |
 | 2026-11-25 | 卖出 | DIS | 124.66 | 81.2225 | grid_take_profit | Yahoo Finance daily OHLC |
 | 2026-11-30 | 卖出 | DIS | 128.29 | 81.2225 | grid_take_profit | Yahoo Finance daily OHLC |
+| 2026-12-04 | 卖出 | AAPL | 345.87 | 55.7166 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | COST | 1105.04 | 17.8403 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | PG | 176.94 | 57.4875 | grid_take_profit | Yahoo Finance daily open gap |
+| 2026-12-04 | 卖出 | PG | 175.88 | 57.4875 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | WMT | 126.51 | 77.2462 | time_exit | Yahoo Finance daily close |
 
 ### us_full_market
 
@@ -588,6 +549,12 @@
 | 2026-11-20 | 买入 | WMT | 127.26 | 157.1586 | cycle_entry | US daily open simulation |
 | 2026-11-24 | 卖出 | WMT | 131.08 | 78.5793 | grid_take_profit | Yahoo Finance daily OHLC |
 | 2026-11-25 | 卖出 | CAH | 284.82 | 36.1638 | grid_take_profit | Yahoo Finance daily OHLC |
+| 2026-12-04 | 卖出 | CAH | 270.11 | 36.1638 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | COST | 1105.04 | 18.1482 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | PG | 176.94 | 58.4795 | grid_take_profit | Yahoo Finance daily open gap |
+| 2026-12-04 | 卖出 | PG | 175.88 | 58.4795 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | PTC | 196.50 | 102.3384 | time_exit | Yahoo Finance daily close |
+| 2026-12-04 | 卖出 | WMT | 126.51 | 78.5793 | time_exit | Yahoo Finance daily close |
 
 ## 多基准比较
 
@@ -595,238 +562,225 @@
 
 | 基准 | 基准累计收益 | 策略超额 |
 | --- | ---: | ---: |
-| SPY | -1.65% | +7.16pp |
-| QQQ | -1.45% | +6.96pp |
-| IWM | -6.20% | +11.71pp |
-| DIA | -2.26% | +7.77pp |
-| RSP | +0.65% | +4.86pp |
+| SPY | -3.13% | +9.04pp |
+| QQQ | -4.06% | +9.97pp |
+| IWM | -6.50% | +12.42pp |
+| DIA | -3.06% | +8.97pp |
+| RSP | +0.57% | +5.34pp |
 
-当前周期：`open`，信号日 `2026-11-19`。
+当前周期：`pending`，信号日 `2026-12-11`。
 周期策略版本：`2.1`；评分卡：`us_evidence_news_v3`。
-候选：WMT (86.7)、COST (79.6)、AAPL (77.3)、PG (75.6)
+候选：V (80.0)、MA (80.0)、PG (79.7)
 
 ### diversified_60
 
 | 基准 | 基准累计收益 | 策略超额 |
 | --- | ---: | ---: |
-| SPY | -1.65% | +0.87pp |
-| QQQ | -1.45% | +0.66pp |
-| IWM | -6.20% | +5.41pp |
-| DIA | -2.26% | +1.47pp |
-| RSP | +0.65% | -1.44pp |
+| SPY | -3.13% | +2.64pp |
+| QQQ | -4.06% | +3.57pp |
+| IWM | -6.50% | +6.01pp |
+| DIA | -3.06% | +2.57pp |
+| RSP | +0.57% | -1.06pp |
 
-当前周期：`open`，信号日 `2026-11-19`。
+当前周期：`pending`，信号日 `2026-12-11`。
 周期策略版本：`2.1`；评分卡：`us_evidence_news_v3`。
-候选：WMT (89.0)、COST (87.1)、AAPL (81.8)、DIS (81.6)、PG (80.8)
+候选：DIS (85.6)、MA (84.8)、PG (84.2)、V (83.7)、MCD (78.1)
 
 ### us_full_market
 
 | 基准 | 基准累计收益 | 策略超额 |
 | --- | ---: | ---: |
-| SPY | +3.38% | -2.90pp |
-| QQQ | +5.01% | -4.52pp |
-| IWM | +4.87% | -4.39pp |
-| DIA | +4.14% | -3.66pp |
-| RSP | +3.54% | -3.06pp |
+| SPY | +1.83% | -0.93pp |
+| QQQ | +2.23% | -1.33pp |
+| IWM | +4.53% | -3.63pp |
+| DIA | +3.29% | -2.39pp |
+| RSP | +3.47% | -2.56pp |
 
-当前周期：`open`，信号日 `2026-11-19`。
+当前周期：`pending`，信号日 `2026-12-11`。
 周期策略版本：`2.1`；评分卡：`us_evidence_news_v3`。
-候选：COST (90.3)、WMT (88.5)、PTC (87.9)、PG (87.5)、CAH (87.3)
+候选：DIS (89.6)、REGN (89.4)、CASY (89.0)、LYV (88.6)、COR (86.9)
 
 ## 候选与选股理由
 
 ### large_cap_22
 
-信号日 `2026-11-19`，当前周期 `open`。
+信号日 `2026-12-11`，当前周期 `pending`。
 
-#### 1. WMT - 86.7 分
+#### 1. V - 80.0 分
 
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 13 条，财报/披露 4 条，研报/评级 5 条，资讯调整 +3.0 分。
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 21 条，财报/披露 4 条，研报/评级 2 条，资讯调整 +0.0 分。
 
-- 因子：趋势确认 85.4（25%）；动量质量 67.3（20%）；风险控制 88.1（20%）；流动性容量 75.0（15%）；相对强度 100.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 126.04 站上 MA20 124.92；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 81.3，高于门槛 55；60 日涨跌幅 +20.8%，处于规则允许区间；20 日波动率 24.8%、回撤 -2.8%、ATR 2.3% 均未触发硬风控
+- 因子：趋势确认 82.8（25%）；动量质量 65.0（20%）；风险控制 90.1（20%）；流动性容量 100.0（15%）；相对强度 33.3（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 429.40 站上 MA20 424.36；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 73.7，高于门槛 55；60 日涨跌幅 +16.3%，处于规则允许区间；20 日波动率 22.9%、回撤 -5.8%、ATR 1.9% 均未触发硬风控
 - 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：未触发额外技术风险标记
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 83.7，资讯调整 +3.0，最终 86.7
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 2. COST - 79.6 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 8 条，财报/披露 2 条，研报/评级 4 条，资讯调整 +0.0 分。
-
-- 因子：趋势确认 94.8（25%）；动量质量 74.0（20%）；风险控制 93.2（20%）；流动性容量 50.0（15%）；相对强度 50.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 1093.83 站上 MA20 1052.12；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 85.1，高于门槛 55；60 日涨跌幅 +14.6%，处于规则允许区间；20 日波动率 22.6%、回撤 -2.2%、ATR 1.8% 均未触发硬风控
-- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
 - 风险提示：RSI 处于 overbought，短线回撤概率可能上升
 - 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
 - 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 79.6，资讯调整 +0.0，最终 79.6
+- 分数拆分：技术 80.0，资讯调整 +0.0，最终 80.0
 - 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
 
-#### 3. AAPL - 77.3 分
+#### 2. MA - 80.0 分
 
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 20 条，财报/披露 2 条，研报/评级 14 条，资讯调整 -0.6 分。
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 18 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
 
-- 因子：趋势确认 84.3（25%）；动量质量 64.2（20%）；风险控制 82.4（20%）；流动性容量 100.0（15%）；相对强度 25.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 349.21 站上 MA20 347.55；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 78.0，高于门槛 55；60 日涨跌幅 +11.5%，处于规则允许区间；20 日波动率 28.2%、回撤 -4.9%、ATR 2.4% 均未触发硬风控
-- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：analyst_downgrade
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 77.9，资讯调整 -0.6，最终 77.3
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 4. PG - 75.6 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 23 条，财报/披露 3 条，研报/评级 14 条，资讯调整 +0.6 分。
-
-- 因子：趋势确认 84.9（25%）；动量质量 65.3（20%）；风险控制 97.3（20%）；流动性容量 25.0（15%）；相对强度 75.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 167.85 站上 MA20 165.57；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 79.8，高于门槛 55；60 日涨跌幅 +16.5%，处于规则允许区间；20 日波动率 19.8%、回撤 -3.0%、ATR 1.9% 均未触发硬风控
+- 因子：趋势确认 85.0（25%）；动量质量 67.0（20%）；风险控制 93.4（20%）；流动性容量 66.7（15%）；相对强度 66.7（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 661.33 站上 MA20 657.98；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 80.0，高于门槛 55；60 日涨跌幅 +17.1%，处于规则允许区间；20 日波动率 21.4%、回撤 -5.5%、ATR 1.9% 均未触发硬风控
 - 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
 - 风险提示：未触发额外技术风险标记
 - 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
 - 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 75.0，资讯调整 +0.6，最终 75.6
+- 分数拆分：技术 80.0，资讯调整 +0.0，最终 80.0
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 3. PG - 79.7 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 18 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 85.1（25%）；动量质量 67.3（20%）；风险控制 100.0（20%）；流动性容量 33.3（15%）；相对强度 100.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 173.06 站上 MA20 172.89；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 80.3，高于门槛 55；60 日涨跌幅 +18.1%，处于规则允许区间；20 日波动率 15.0%、回撤 -3.0%、ATR 1.5% 均未触发硬风控
+- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：未触发额外技术风险标记
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 79.7，资讯调整 +0.0，最终 79.7
 - 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
 
 ### diversified_60
 
-信号日 `2026-11-19`，当前周期 `open`。
+信号日 `2026-12-11`，当前周期 `pending`。
 
-#### 1. WMT - 89.0 分
+#### 1. DIS - 85.6 分
 
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 13 条，财报/披露 4 条，研报/评级 5 条，资讯调整 +3.0 分。
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 24 条，财报/披露 1 条，研报/评级 3 条，资讯调整 +0.0 分。
 
-- 因子：趋势确认 85.4（25%）；动量质量 67.3（20%）；风险控制 88.1（20%）；流动性容量 90.0（15%）；相对强度 100.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 126.04 站上 MA20 124.92；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 81.3，高于门槛 55；60 日涨跌幅 +20.8%，处于规则允许区间；20 日波动率 24.8%、回撤 -2.8%、ATR 2.3% 均未触发硬风控
+- 因子：趋势确认 96.1（25%）；动量质量 77.3（20%）；风险控制 85.6（20%）；流动性容量 60.0（15%）；相对强度 100.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 131.70 站上 MA20 126.25；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 88.8，高于门槛 55；60 日涨跌幅 +25.0%，处于规则允许区间；20 日波动率 26.8%、回撤 -3.6%、ATR 2.3% 均未触发硬风控
+- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：RSI 处于 overbought，短线回撤概率可能上升
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 85.6，资讯调整 +0.0，最终 85.6
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 2. MA - 84.8 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 18 条，财报/披露 2 条，研报/评级 2 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 85.0（25%）；动量质量 67.0（20%）；风险控制 93.4（20%）；流动性容量 90.0（15%）；相对强度 80.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 661.33 站上 MA20 657.98；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 80.0，高于门槛 55；60 日涨跌幅 +17.1%，处于规则允许区间；20 日波动率 21.4%、回撤 -5.5%、ATR 1.9% 均未触发硬风控
 - 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：未触发额外技术风险标记
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 84.8，资讯调整 +0.0，最终 84.8
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 3. PG - 84.2 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 18 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 85.1（25%）；动量质量 67.3（20%）；风险控制 100.0（20%）；流动性容量 70.0（15%）；相对强度 90.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 173.06 站上 MA20 172.89；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 80.3，高于门槛 55；60 日涨跌幅 +18.1%，处于规则允许区间；20 日波动率 15.0%、回撤 -3.0%、ATR 1.5% 均未触发硬风控
+- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：未触发额外技术风险标记
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 84.2，资讯调整 +0.0，最终 84.2
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 4. V - 83.7 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 21 条，财报/披露 4 条，研报/评级 2 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 82.8（25%）；动量质量 65.0（20%）；风险控制 90.1（20%）；流动性容量 100.0（15%）；相对强度 70.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 429.40 站上 MA20 424.36；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 73.7，高于门槛 55；60 日涨跌幅 +16.3%，处于规则允许区间；20 日波动率 22.9%、回撤 -5.8%、ATR 1.9% 均未触发硬风控
+- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：RSI 处于 overbought，短线回撤概率可能上升
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 83.7，资讯调整 +0.0，最终 83.7
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 5. MCD - 78.1 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 20 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 84.7（25%）；动量质量 66.9（20%）；风险控制 100.0（20%）；流动性容量 50.0（15%）；相对强度 60.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 283.78 站上 MA20 277.77；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 79.3，高于门槛 55；60 日涨跌幅 +15.0%，处于规则允许区间；20 日波动率 16.6%、回撤 -3.5%、ATR 1.8% 均未触发硬风控
+- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：未触发额外技术风险标记
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 78.1，资讯调整 +0.0，最终 78.1
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+### us_full_market
+
+信号日 `2026-12-11`，当前周期 `pending`。
+
+#### 1. DIS - 89.6 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 24 条，财报/披露 1 条，研报/评级 3 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 96.1（25%）；动量质量 77.3（20%）；风险控制 85.6（20%）；流动性容量 96.7（15%）；相对强度 85.2（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 131.70 站上 MA20 126.25；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 88.8，高于门槛 55；60 日涨跌幅 +25.0%，处于规则允许区间；20 日波动率 26.8%、回撤 -3.6%、ATR 2.3% 均未触发硬风控
+- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：RSI 处于 overbought，短线回撤概率可能上升
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 89.6，资讯调整 +0.0，最终 89.6
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 2. REGN - 89.4 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 23 条，财报/披露 1 条，研报/评级 1 条，资讯调整 +0.0 分。
+
+- 因子：趋势确认 96.9（25%）；动量质量 81.3（20%）；风险控制 81.6（20%）；流动性容量 88.0（15%）；相对强度 94.0（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 1041.10 站上 MA20 987.22；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 91.2，高于门槛 55；60 日涨跌幅 +32.0%，处于规则允许区间；20 日波动率 28.6%、回撤 -3.8%、ATR 2.5% 均未触发硬风控
+- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
+- 风险提示：RSI 处于 overbought，短线回撤概率可能上升
+- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
+- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
+- 分数拆分：技术 89.4，资讯调整 +0.0，最终 89.4
+- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
+
+#### 3. CASY - 89.0 分
+
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 24 条，财报/披露 12 条，研报/评级 3 条，资讯调整 +3.0 分。
+
+- 因子：趋势确认 97.8（25%）；动量质量 78.5（20%）；风险控制 83.3（20%）；流动性容量 74.9（15%）；相对强度 79.2（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 739.94 站上 MA20 708.21；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 93.7，高于门槛 55；60 日涨跌幅 +21.9%，处于规则允许区间；20 日波动率 25.7%、回撤 -3.9%、ATR 3.0% 均未触发硬风控
+- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
 - 风险提示：未触发额外技术风险标记
 - 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
 - 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
 - 分数拆分：技术 86.0，资讯调整 +3.0，最终 89.0
 - 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
 
-#### 2. COST - 87.1 分
+#### 4. LYV - 88.6 分
 
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 8 条，财报/披露 2 条，研报/评级 4 条，资讯调整 +0.0 分。
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 23 条，财报/披露 5 条，研报/评级 3 条，资讯调整 +1.5 分。
 
-- 因子：趋势确认 94.8（25%）；动量质量 74.0（20%）；风险控制 93.2（20%）；流动性容量 80.0（15%）；相对强度 80.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 1093.83 站上 MA20 1052.12；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 85.1，高于门槛 55；60 日涨跌幅 +14.6%，处于规则允许区间；20 日波动率 22.6%、回撤 -2.2%、ATR 1.8% 均未触发硬风控
+- 因子：趋势确认 95.0（25%）；动量质量 76.8（20%）；风险控制 90.0（20%）；流动性容量 92.3（15%）；相对强度 61.7（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 195.93 站上 MA20 185.39；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 85.7，高于门槛 55；60 日涨跌幅 +16.4%，处于规则允许区间；20 日波动率 23.9%、回撤 -3.6%、ATR 2.2% 均未触发硬风控
 - 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
 - 风险提示：RSI 处于 overbought，短线回撤概率可能上升
 - 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
 - 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 87.1，资讯调整 +0.0，最终 87.1
+- 分数拆分：技术 87.1，资讯调整 +1.5，最终 88.6
 - 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
 
-#### 3. AAPL - 81.8 分
+#### 5. COR - 86.9 分
 
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 20 条，财报/披露 2 条，研报/评级 14 条，资讯调整 -0.6 分。
+> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 23 条，财报/披露 2 条，研报/评级 1 条，资讯调整 +0.0 分。
 
-- 因子：趋势确认 84.3（25%）；动量质量 64.2（20%）；风险控制 82.4（20%）；流动性容量 100.0（15%）；相对强度 70.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 349.21 站上 MA20 347.55；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 78.0，高于门槛 55；60 日涨跌幅 +11.5%，处于规则允许区间；20 日波动率 28.2%、回撤 -4.9%、ATR 2.4% 均未触发硬风控
-- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：analyst_downgrade
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 82.4，资讯调整 -0.6，最终 81.8
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 4. DIS - 81.6 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 8 条，财报/披露 4 条，研报/评级 0 条，资讯调整 +1.5 分。
-
-- 因子：趋势确认 96.3（25%）；动量质量 72.0（20%）；风险控制 80.8（20%）；流动性容量 70.0（15%）；相对强度 50.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 120.25 站上 MA20 115.88；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 89.4，高于门槛 55；60 日涨跌幅 +9.7%，处于规则允许区间；20 日波动率 29.5%、回撤 -3.1%、ATR 2.4% 均未触发硬风控
-- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：未触发额外技术风险标记
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 80.1，资讯调整 +1.5，最终 81.6
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 5. PG - 80.8 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 23 条，财报/披露 3 条，研报/评级 14 条，资讯调整 +0.6 分。
-
-- 因子：趋势确认 84.9（25%）；动量质量 65.3（20%）；风险控制 97.3（20%）；流动性容量 50.0（15%）；相对强度 90.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 167.85 站上 MA20 165.57；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 79.8，高于门槛 55；60 日涨跌幅 +16.5%，处于规则允许区间；20 日波动率 19.8%、回撤 -3.0%、ATR 1.9% 均未触发硬风控
-- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：未触发额外技术风险标记
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 80.2，资讯调整 +0.6，最终 80.8
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-### us_full_market
-
-信号日 `2026-11-19`，当前周期 `open`。
-
-#### 1. COST - 90.3 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 6 条，财报/披露 2 条，研报/评级 3 条，资讯调整 +0.0 分。
-
-- 因子：趋势确认 94.8（25%）；动量质量 74.0（20%）；风险控制 93.2（20%）；流动性容量 98.0（15%）；相对强度 85.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 1093.83 站上 MA20 1052.12；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 85.1，高于门槛 55；60 日涨跌幅 +14.6%，处于规则允许区间；20 日波动率 22.6%、回撤 -2.2%、ATR 1.8% 均未触发硬风控
+- 因子：趋势确认 95.1（25%）；动量质量 76.4（20%）；风险控制 88.5（20%）；流动性容量 88.5（15%）；相对强度 68.3（10%）；数据质量 100.0（10%）
+- 入选证据：收盘价 361.72 站上 MA20 352.28；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 86.0，高于门槛 55；60 日涨跌幅 +17.1%，处于规则允许区间；20 日波动率 22.6%、回撤 -5.8%、ATR 2.3% 均未触发硬风控
 - 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
 - 风险提示：RSI 处于 overbought，短线回撤概率可能上升
 - 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
 - 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 90.3，资讯调整 +0.0，最终 90.3
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 2. WMT - 88.5 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 12 条，财报/披露 3 条，研报/评级 5 条，资讯调整 +1.5 分。
-
-- 因子：趋势确认 85.4（25%）；动量质量 67.3（20%）；风险控制 88.1（20%）；流动性容量 99.3（15%）；相对强度 96.6（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 126.04 站上 MA20 124.92；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 81.3，高于门槛 55；60 日涨跌幅 +20.8%，处于规则允许区间；20 日波动率 24.8%、回撤 -2.8%、ATR 2.3% 均未触发硬风控
-- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：未触发额外技术风险标记
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 87.0，资讯调整 +1.5，最终 88.5
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 3. PTC - 87.9 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 8 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
-
-- 因子：趋势确认 86.5（25%）；动量质量 71.5（20%）；风险控制 100.0（20%）；流动性容量 81.0（15%）；相对强度 98.0（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 195.63 站上 MA20 195.28；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 84.2，高于门槛 55；60 日涨跌幅 +29.0%，处于规则允许区间；20 日波动率 4.8%、回撤 -0.8%、ATR 0.5% 均未触发硬风控
-- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：未触发额外技术风险标记
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 87.9，资讯调整 +0.0，最终 87.9
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 4. PG - 87.5 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；未触发额外技术风险标记。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 23 条，财报/披露 3 条，研报/评级 14 条，资讯调整 +0.6 分。
-
-- 因子：趋势确认 84.9（25%）；动量质量 65.3（20%）；风险控制 97.3（20%）；流动性容量 95.2（15%）；相对强度 89.1（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 167.85 站上 MA20 165.57；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 neutral，满足趋势白名单；趋势信号 79.8，高于门槛 55；60 日涨跌幅 +16.5%，处于规则允许区间；20 日波动率 19.8%、回撤 -3.0%、ATR 1.9% 均未触发硬风控
-- 观察项：MACD 仅为 neutral，需要观察是否转强；估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：未触发额外技术风险标记
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 86.9，资讯调整 +0.6，最终 87.5
-- 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
-
-#### 5. CAH - 87.3 分
-
-> 趋势确认、风险控制贡献居前并通过全部硬筛选；RSI 处于 overbought，短线回撤概率可能上升。 基本面未验证，因此只作为模拟候选。 资讯层：近期待核验资料 8 条，财报/披露 1 条，研报/评级 0 条，资讯调整 +0.0 分。
-
-- 因子：趋势确认 94.8（25%）；动量质量 71.3（20%）；风险控制 88.2（20%）；流动性容量 88.4（15%）；相对强度 84.4（10%）；数据质量 100.0（10%）
-- 入选证据：收盘价 272.34 站上 MA20 265.21；MA5 >= MA20 >= MA60，均线结构偏多；MACD 为 bullish，满足趋势白名单；趋势信号 85.1，高于门槛 55；60 日涨跌幅 +14.5%，处于规则允许区间；20 日波动率 24.1%、回撤 -4.1%、ATR 2.5% 均未触发硬风控
-- 观察项：估值、市值与财务质量未接入本次日线回放，未参与评分
-- 风险提示：RSI 处于 overbought，短线回撤概率可能上升
-- 失效条件：收盘价跌破 MA20 或 MACD 转为 bearish；20 日波动率高于 45.0%、20 日回撤低于 -15.0%、ATR 高于 6.5%；行情数据质量低于可审计要求
-- 数据来源：Yahoo Finance 复权 OHLCV 日线（收盘后信号）；Yahoo Finance 新闻、SEC 披露索引与公开分析师评级变更
-- 分数拆分：技术 87.3，资讯调整 +0.0，最终 87.3
+- 分数拆分：技术 86.9，资讯调整 +0.0，最终 86.9
 - 分数说明：0-100 规则排序分：技术分叠加可审计资讯调整（-8 至 +4 分）；只用于同日同股票池比较，不是上涨概率或预期收益。
 
 ## 验证门槛
